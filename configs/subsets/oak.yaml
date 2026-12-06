@@ -1,0 +1,4 @@
+# Only oaks (genus Quercus): the small subset to get the pipeline working end to end
+name: oak
+mode: genus
+genera: [Quercus]

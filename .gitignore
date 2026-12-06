@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+*.egg-info/
+.ipynb_checkpoints/
+.pytest_cache/
+# large files: the dataset, the embeddings, the attacked images
+data/*.zip
+data/plantnet_300K/
+outputs/
+logs/

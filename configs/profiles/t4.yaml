@@ -1,0 +1,6 @@
+# Google Colab T4 (16 GB)
+encoder:
+  batch_size: 128
+  num_workers: 2
+attack:
+  batch_size: 16

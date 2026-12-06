@@ -1,0 +1,6 @@
+# NVIDIA RTX 2060 (6 GB, fp16)
+encoder:
+  batch_size: 64
+  num_workers: 4
+attack:
+  batch_size: 8
