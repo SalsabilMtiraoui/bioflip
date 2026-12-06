@@ -1,0 +1,1082 @@
+species_id,name,domain,kingdom,phylum,class,order,family,genus,species,match
+1355868,Lactuca virosa L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Asterales,Asteraceae,Lactuca,Lactuca virosa,EXACT
+1355920,Pelargonium capitatum (L.) L'Hér.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Geraniales,Geraniaceae,Pelargonium,Pelargonium capitatum,EXACT
+1355932,Pelargonium graveolens L'Hér.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Geraniales,Geraniaceae,Pelargonium,Pelargonium graveolens,EXACT
+1355936,Cirsium arvense (L.) Scop.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Asterales,Asteraceae,Cirsium,Cirsium arvense,EXACT
+1355937,Cirsium vulgare (Savi) Ten.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Asterales,Asteraceae,Cirsium,Cirsium vulgare,EXACT
+1355955,Pelargonium odoratissimum (L.) L'Hér.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Geraniales,Geraniaceae,Pelargonium,Pelargonium odoratissimum,EXACT
+1355959,Pelargonium peltatum (L.) L'Hér.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Geraniales,Geraniaceae,Pelargonium,Pelargonium peltatum,EXACT
+1355961,Pelargonium quercifolium (L. f.) L'Hér.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Geraniales,Geraniaceae,Pelargonium,Pelargonium quercifolium,EXACT
+1355978,Pelargonium zonale (L.) L'Hér.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Geraniales,Geraniaceae,Pelargonium,Pelargonium zonale,EXACT
+1355990,Mercurialis annua L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Malpighiales,Euphorbiaceae,Mercurialis,Mercurialis annua,EXACT
+1356003,Phyllanthus tenellus Roxb.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Malpighiales,Phyllanthaceae,Phyllanthus,Phyllanthus tenellus,EXACT
+1356022,Hypericum perforatum L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Malpighiales,Hypericaceae,Hypericum,Hypericum perforatum,EXACT
+1356037,Egeria densa Planch.,Eukaryota,Plantae,Tracheophyta,Liliopsida,Alismatales,Hydrocharitaceae,Elodea,Elodea densa,EXACT
+1356055,Ibicella lutea (Lindl.) Van Eselt.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Lamiales,Martyniaceae,Ibicella,Ibicella lutea,EXACT
+1356075,Tradescantia fluminensis Vell.,Eukaryota,Plantae,Tracheophyta,Liliopsida,Commelinales,Commelinaceae,Tradescantia,Tradescantia fluminensis,EXACT
+1356076,Tradescantia zebrina Heynh. ex Bosse,Eukaryota,Plantae,Tracheophyta,Liliopsida,Commelinales,Commelinaceae,Tradescantia,Tradescantia zebrina,EXACT
+1356111,Lamium amplexicaule L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Lamiales,Lamiaceae,Lamium,Lamium amplexicaule,EXACT
+1356126,Lavandula dentata L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Lamiales,Lamiaceae,Lavandula,Lavandula dentata,EXACT
+1356138,Striga asiatica (L.) Kuntze,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Lamiales,Orobanchaceae,Striga,Striga asiatica,EXACT
+1356257,Melilotus albus Medik.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fabales,Fabaceae,Melilotus,Melilotus albus,EXACT
+1356278,Trifolium fragiferum L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fabales,Fabaceae,Trifolium,Trifolium fragiferum,EXACT
+1356279,Asystasia gangetica (L.) T. Anderson,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Lamiales,Acanthaceae,Asystasia,Asystasia gangetica,EXACT
+1356309,Nymphaea nouchali Burm. f.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Nymphaeales,Nymphaeaceae,Nymphaea,Nymphaea nouchali,EXACT
+1356379,Dryopteris aemula (Aiton) Kuntze,Eukaryota,Plantae,Tracheophyta,Polypodiopsida,Polypodiales,Dryopteridaceae,Dryopteris,Dryopteris aemula,EXACT
+1356380,Dryopteris affinis (Lowe) Fraser-Jenk.,Eukaryota,Plantae,Tracheophyta,Polypodiopsida,Polypodiales,Dryopteridaceae,Dryopteris,Dryopteris affinis,EXACT
+1356382,Dryopteris filix-mas (L.) Schott,Eukaryota,Plantae,Tracheophyta,Polypodiopsida,Polypodiales,Dryopteridaceae,Dryopteris,Dryopteris filix-mas,EXACT
+1356420,Nephrolepis cordifolia (L.) C. Presl,Eukaryota,Plantae,Tracheophyta,Polypodiopsida,Polypodiales,Nephrolepidaceae,Nephrolepis,Nephrolepis cordifolia,EXACT
+1356421,Nephrolepis exaltata (L.) Schott,Eukaryota,Plantae,Tracheophyta,Polypodiopsida,Polypodiales,Nephrolepidaceae,Nephrolepis,Nephrolepis exaltata,EXACT
+1356428,Osmunda regalis L.,Eukaryota,Plantae,Tracheophyta,Polypodiopsida,Osmundales,Osmundaceae,Osmunda,Osmunda regalis,EXACT
+1356469,Achyranthes aspera L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Caryophyllales,Amaranthaceae,Achyranthes,Achyranthes aspera,EXACT
+1356692,Lithodora fruticosa (L.) Griseb.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Boraginales,Boraginaceae,Lithodora,Lithodora fruticosa,EXACT
+1356781,Humulus lupulus L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Rosales,Cannabaceae,Humulus,Humulus lupulus,EXACT
+1356816,Vaccaria hispanica (Mill.) Rauschert,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Caryophyllales,Caryophyllaceae,Gypsophila,Gypsophila vaccaria,EXACT
+1356847,Spergularia rubra (L.) J. Presl & C. Presl,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Caryophyllales,Caryophyllaceae,Spergularia,Spergularia rubra,EXACT
+1356901,Moehringia trinervia (L.) Clairv.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Caryophyllales,Caryophyllaceae,Moehringia,Moehringia trinervia,EXACT
+1357330,Calendula officinalis L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Asterales,Asteraceae,Calendula,Calendula officinalis,EXACT
+1357331,Calendula stellata Cav.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Asterales,Asteraceae,Calendula,Calendula stellata,EXACT
+1357367,Carthamus caeruleus L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Asterales,Asteraceae,Carduncellus,Carduncellus caeruleus,EXACT
+1357379,Carthamus lanatus L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Asterales,Asteraceae,Carthamus,Carthamus lanatus,EXACT
+1357506,Cirsium monspessulanum (L.) Hill,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Asterales,Asteraceae,Cirsium,Cirsium monspessulanum,EXACT
+1357635,Helminthotheca echioides (L.) Holub,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Asterales,Asteraceae,Helminthotheca,Helminthotheca echioides,EXACT
+1357652,Hyoseris radiata L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Asterales,Asteraceae,Hyoseris,Hyoseris radiata,EXACT
+1357677,Lactuca muralis (L.) Gaertn.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Asterales,Asteraceae,Mycelis,Mycelis muralis,EXACT
+1357681,Lactuca saligna L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Asterales,Asteraceae,Lactuca,Lactuca saligna,EXACT
+1357682,Lactuca tenerrima Pourr.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Asterales,Asteraceae,Lactuca,Lactuca tenerrima,EXACT
+1357705,Limbarda crithmoides (L.) Dumort.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Asterales,Asteraceae,Limbarda,Limbarda crithmoides,EXACT
+1358094,Sedum acre L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Saxifragales,Crassulaceae,Sedum,Sedum acre,EXACT
+1358095,Sedum album L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Saxifragales,Crassulaceae,Sedum,Sedum album,EXACT
+1358096,Sedum amplexicaule DC.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Saxifragales,Crassulaceae,Petrosedum,Petrosedum amplexicaule,EXACT
+1358097,Sedum andegavense (DC.) Desv.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Saxifragales,Crassulaceae,Sedum,Sedum andegavense,EXACT
+1358099,Sedum brevifolium DC.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Saxifragales,Crassulaceae,Sedum,Sedum brevifolium,EXACT
+1358101,Sedum caeruleum L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Saxifragales,Crassulaceae,Sedum,Sedum caeruleum,EXACT
+1358102,Sedum caespitosum (Cav.) DC.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Saxifragales,Crassulaceae,Sedum,Sedum cespitosum,EXACT
+1358103,Sedum cepaea L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Saxifragales,Crassulaceae,Sedum,Sedum cepaea,EXACT
+1358105,Sedum dasyphyllum L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Saxifragales,Crassulaceae,Sedum,Sedum dasyphyllum,EXACT
+1358108,Sedum forsterianum Sm.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Saxifragales,Crassulaceae,Petrosedum,Petrosedum forsterianum,EXACT
+1358112,Sedum hirsutum All.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Saxifragales,Crassulaceae,Sedum,Sedum hirsutum,EXACT
+1358119,Sedum litoreum Guss.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Saxifragales,Crassulaceae,Sedum,Sedum litoreum,EXACT
+1358127,Sedum multiceps Coss. & Durieu,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Saxifragales,Crassulaceae,Sedum,Sedum multiceps,EXACT
+1358132,Sedum rubens L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Saxifragales,Crassulaceae,Sedum,Sedum rubens,EXACT
+1358133,Sedum sediforme (Jacq.) Pau,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Saxifragales,Crassulaceae,Petrosedum,Petrosedum sediforme,EXACT
+1358150,Alliaria petiolata (M. Bieb.) Cavara & Grande,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Brassicales,Brassicaceae,Alliaria,Alliaria petiolata,EXACT
+1358193,Boscia angustifolia A. Rich.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Brassicales,Capparaceae,Boscia,Boscia angustifolia,EXACT
+1358302,Fibigia clypeata (L.) Medik.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Brassicales,Brassicaceae,Fibigia,Fibigia clypeata,EXACT
+1358365,Maerua angolensis DC.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Brassicales,Capparaceae,Maerua,Maerua angolensis,EXACT
+1358519,Acalypha virginica L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Malpighiales,Euphorbiaceae,Acalypha,Acalypha virginica,EXACT
+1358605,Mercurialis perennis L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Malpighiales,Euphorbiaceae,Mercurialis,Mercurialis perennis,EXACT
+1358608,Phyllanthus reticulatus Poir.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Malpighiales,Phyllanthaceae,Phyllanthus,Phyllanthus reticulatus,EXACT
+1358689,Hypericum androsaemum L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Malpighiales,Hypericaceae,Hypericum,Hypericum androsaemum,EXACT
+1358690,Hypericum australe Ten.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Malpighiales,Hypericaceae,Hypericum,Hypericum australe,EXACT
+1358691,Hypericum canariense L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Malpighiales,Hypericaceae,Hypericum,Hypericum canariense,EXACT
+1358695,Hypericum empetrifolium Willd.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Malpighiales,Hypericaceae,Hypericum,Hypericum empetrifolium,EXACT
+1358699,Hypericum hircinum L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Malpighiales,Hypericaceae,Hypericum,Hypericum hircinum,EXACT
+1358700,Hypericum hirsutum L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Malpighiales,Hypericaceae,Hypericum,Hypericum hirsutum,EXACT
+1358701,Hypericum humifusum L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Malpighiales,Hypericaceae,Hypericum,Hypericum humifusum,EXACT
+1358703,Hypericum linariifolium Vahl,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Malpighiales,Hypericaceae,Hypericum,Hypericum linariifolium,EXACT
+1358704,Hypericum montanum L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Malpighiales,Hypericaceae,Hypericum,Hypericum montanum,EXACT
+1358706,Hypericum perfoliatum L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Malpighiales,Hypericaceae,Hypericum,Hypericum perfoliatum,EXACT
+1358710,Hypericum tetrapterum Fr.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Malpighiales,Hypericaceae,Hypericum,Hypericum tetrapterum,EXACT
+1358711,Hypericum tomentosum L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Malpighiales,Hypericaceae,Hypericum,Hypericum tomentosum,EXACT
+1358748,Lamium bifidum Cirillo,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Lamiales,Lamiaceae,Lamium,Lamium bifidum,EXACT
+1358749,Lamium flexuosum Ten.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Lamiales,Lamiaceae,Lamium,Lamium flexuosum,EXACT
+1358750,Lamium garganicum L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Lamiales,Lamiaceae,Lamium,Lamium garganicum,EXACT
+1358751,Lamium hybridum Vill.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Lamiales,Lamiaceae,Lamium,Lamium hybridum,EXACT
+1358752,Lamium purpureum L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Lamiales,Lamiaceae,Lamium,Lamium purpureum,EXACT
+1358755,Lavandula canariensis Mill.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Lamiales,Lamiaceae,Lavandula,Lavandula canariensis,EXACT
+1358759,Lavandula minutolii Bolle,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Lamiales,Lamiaceae,Lavandula,Lavandula minutolii,EXACT
+1358760,Lavandula multifida L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Lamiales,Lamiaceae,Lavandula,Lavandula multifida,EXACT
+1358766,Lavandula stoechas L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Lamiales,Lamiaceae,Lavandula,Lavandula stoechas,EXACT
+1359060,Acacia mellifera (Vahl) Benth.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fabales,Fabaceae,Senegalia,Senegalia mellifera,EXACT
+1359064,Acacia seyal Delile,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fabales,Fabaceae,Vachellia,Vachellia seyal,EXACT
+1359065,Acacia tortilis (Forssk.) Hayne,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fabales,Fabaceae,Vachellia,Vachellia tortilis,EXACT
+1359197,Galega officinalis L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fabales,Fabaceae,Galega,Galega officinalis,EXACT
+1359331,Lupinus cosentinii Guss.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fabales,Fabaceae,Lupinus,Lupinus cosentinii,EXACT
+1359332,Lupinus micranthus Guss.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fabales,Fabaceae,Lupinus,Lupinus gussoneanus,EXACT
+1359359,Melilotus italicus (L.) Lam.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fabales,Fabaceae,Melilotus,Melilotus italicus,EXACT
+1359364,Melilotus sulcatus Desf.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fabales,Fabaceae,Melilotus,Melilotus sulcatus,EXACT
+1359483,Trifolium angustifolium L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fabales,Fabaceae,Trifolium,Trifolium angustifolium,EXACT
+1359485,Trifolium arvense L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fabales,Fabaceae,Trifolium,Trifolium arvense,EXACT
+1359486,Trifolium aureum Pollich,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fabales,Fabaceae,Trifolium,Trifolium aureum,EXACT
+1359488,Trifolium campestre Schreb.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fabales,Fabaceae,Trifolium,Trifolium campestre,EXACT
+1359489,Trifolium cherleri L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fabales,Fabaceae,Trifolium,Trifolium cherleri,EXACT
+1359495,Trifolium hirtum All.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fabales,Fabaceae,Trifolium,Trifolium hirtum,EXACT
+1359497,Trifolium hybridum L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fabales,Fabaceae,Trifolium,Trifolium hybridum,EXACT
+1359498,Trifolium incarnatum L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fabales,Fabaceae,Trifolium,Trifolium incarnatum,EXACT
+1359502,Trifolium lappaceum L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fabales,Fabaceae,Trifolium,Trifolium lappaceum,EXACT
+1359505,Trifolium michelianum Savi,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fabales,Fabaceae,Trifolium,Trifolium michelianum,EXACT
+1359506,Trifolium micranthum Viv.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fabales,Fabaceae,Trifolium,Trifolium micranthum,EXACT
+1359508,Trifolium montanum L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fabales,Fabaceae,Trifolium,Trifolium montanum,EXACT
+1359510,Trifolium ochroleucon Huds.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fabales,Fabaceae,Trifolium,Trifolium ochroleucon,EXACT
+1359513,Trifolium pannonicum Jacq.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fabales,Fabaceae,Trifolium,Trifolium pannonicum,EXACT
+1359514,Trifolium patens Schreb.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fabales,Fabaceae,Trifolium,Trifolium patens,EXACT
+1359517,Trifolium pratense L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fabales,Fabaceae,Trifolium,Trifolium pratense,EXACT
+1359518,Trifolium purpureum Loisel.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fabales,Fabaceae,Trifolium,Trifolium purpureum,EXACT
+1359519,Trifolium resupinatum L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fabales,Fabaceae,Trifolium,Trifolium resupinatum,EXACT
+1359521,Trifolium scabrum L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fabales,Fabaceae,Trifolium,Trifolium scabrum,EXACT
+1359523,Trifolium spumosum L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fabales,Fabaceae,Trifolium,Trifolium spumosum,EXACT
+1359524,Trifolium squamosum L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fabales,Fabaceae,Trifolium,Trifolium squamosum,EXACT
+1359525,Trifolium stellatum L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fabales,Fabaceae,Trifolium,Trifolium stellatum,EXACT
+1359526,Trifolium striatum L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fabales,Fabaceae,Trifolium,Trifolium striatum,EXACT
+1359528,Trifolium subterraneum L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fabales,Fabaceae,Trifolium,Trifolium subterraneum,EXACT
+1359530,Trifolium tomentosum L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fabales,Fabaceae,Trifolium,Trifolium tomentosum,EXACT
+1359616,Punica granatum L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Myrtales,Lythraceae,Punica,Punica granatum,EXACT
+1359620,Alcea rosea L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Malvales,Malvaceae,Alcea,Alcea rosea,EXACT
+1359622,Althaea cannabina L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Malvales,Malvaceae,Althaea,Althaea cannabina,EXACT
+1359625,Althaea officinalis L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Malvales,Malvaceae,Althaea,Althaea officinalis,EXACT
+1359669,Nymphaea alba L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Nymphaeales,Nymphaeaceae,Nymphaea,Nymphaea alba,EXACT
+1359806,Hunnemannia fumariifolia Sweet,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Ranunculales,Papaveraceae,Hunnemannia,Hunnemannia fumariifolia,EXACT
+1359815,Papaver atlanticum (Ball) Coss.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Ranunculales,Papaveraceae,Papaver,Papaver atlanticum,EXACT
+1359821,Papaver rupifragum Boiss. & Reut.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Ranunculales,Papaveraceae,Papaver,Papaver rupifragum,EXACT
+1360004,Goniolimon tataricum (L.) Boiss.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Caryophyllales,Plumbaginaceae,Goniolimon,Goniolimon tataricum,EXACT
+1360147,Adonis aestivalis L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Ranunculales,Ranunculaceae,Adonis,Adonis aestivalis,EXACT
+1360148,Adonis annua L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Ranunculales,Ranunculaceae,Adonis,Adonis annua,EXACT
+1360150,Adonis flammea Jacq.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Ranunculales,Ranunculaceae,Adonis,Adonis flammea,EXACT
+1360152,Adonis microcarpa DC.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Ranunculales,Ranunculaceae,Adonis,Adonis microcarpa,EXACT
+1360153,Anemone coronaria L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Ranunculales,Ranunculaceae,Anemone,Anemone coronaria,EXACT
+1360154,Anemone palmata L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Ranunculales,Ranunculaceae,Anemone,Anemone palmata,EXACT
+1360427,Oldenlandia corymbosa L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Gentianales,Rubiaceae,Oldenlandia,Oldenlandia corymbosa,EXACT
+1360550,Hyoscyamus albus L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Solanales,Solanaceae,Hyoscyamus,Hyoscyamus albus,EXACT
+1360555,Hyoscyamus niger L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Solanales,Solanaceae,Hyoscyamus,Hyoscyamus niger,EXACT
+1360588,Daphne gnidium L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Malvales,Thymelaeaceae,Daphne,Daphne gnidium,EXACT
+1360590,Daphne laureola L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Malvales,Thymelaeaceae,Daphne,Daphne laureola,EXACT
+1360591,Daphne oleoides Schreb.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Malvales,Thymelaeaceae,Daphne,Daphne oleoides,EXACT
+1360618,Berula erecta (Huds.) Coville,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Apiales,Apiaceae,Berula,Berula erecta,EXACT
+1360671,Chaerophyllum temulum L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Apiales,Apiaceae,Chaerophyllum,Chaerophyllum temulum,EXACT
+1360687,Daucus muricatus (L.) L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Apiales,Apiaceae,Daucus,Daucus muricatus,EXACT
+1360759,Meum athamanticum Jacq.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Apiales,Apiaceae,Meum,Meum athamanticum,EXACT
+1360808,Thapsia garganica L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Apiales,Apiaceae,Thapsia,Thapsia garganica,EXACT
+1360811,Thapsia villosa L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Apiales,Apiaceae,Thapsia,Thapsia villosa,EXACT
+1360835,Centranthus calcitrapae (L.) Dufr.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Dipsacales,Caprifoliaceae,Centranthus,Centranthus calcitrapae,EXACT
+1360838,Fedia cornucopiae (L.) Gaertn.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Dipsacales,Caprifoliaceae,Fedia,Fedia cornucopiae,EXACT
+1360976,Pancratium canariense Ker Gawl.,Eukaryota,Plantae,Tracheophyta,Liliopsida,Asparagales,Amaryllidaceae,Pancratium,Pancratium canariense,EXACT
+1360978,Pancratium maritimum L.,Eukaryota,Plantae,Tracheophyta,Liliopsida,Asparagales,Amaryllidaceae,Pancratium,Pancratium maritimum,EXACT
+1360998,Anthericum liliago L.,Eukaryota,Plantae,Tracheophyta,Liliopsida,Asparagales,Asparagaceae,Anthericum,Anthericum liliago,EXACT
+1361024,Butomus umbellatus L.,Eukaryota,Plantae,Tracheophyta,Liliopsida,Alismatales,Butomaceae,Butomus,Butomus umbellatus,EXACT
+1361233,Danthonia decumbens (L.) DC.,Eukaryota,Plantae,Tracheophyta,Liliopsida,Poales,Poaceae,Danthonia,Danthonia decumbens,EXACT
+1361316,Leersia oryzoides (L.) Sw.,Eukaryota,Plantae,Tracheophyta,Liliopsida,Poales,Poaceae,Leersia,Leersia oryzoides,EXACT
+1361357,Phalaris coerulescens Desf.,Eukaryota,Plantae,Tracheophyta,Liliopsida,Poales,Poaceae,Phalaris,Phalaris coerulescens,EXACT
+1361507,Oncostema elongata (Parl.) Speta,Eukaryota,Plantae,Tracheophyta,Liliopsida,Asparagales,Asparagaceae,Scilla,Scilla peruviana,EXACT
+1361508,Oncostema peruviana (L.) Speta,Eukaryota,Plantae,Tracheophyta,Liliopsida,Asparagales,Asparagaceae,Scilla,Scilla peruviana,EXACT
+1361524,Elodea canadensis Michx.,Eukaryota,Plantae,Tracheophyta,Liliopsida,Alismatales,Hydrocharitaceae,Elodea,Elodea canadensis,EXACT
+1361655,Neotinea maculata (Desf.) Stearn,Eukaryota,Plantae,Tracheophyta,Liliopsida,Asparagales,Orchidaceae,Neotinea,Neotinea maculata,EXACT
+1361656,Ophrys apifera Huds.,Eukaryota,Plantae,Tracheophyta,Liliopsida,Asparagales,Orchidaceae,Ophrys,Ophrys apifera,EXACT
+1361658,Ophrys bombyliflora Link,Eukaryota,Plantae,Tracheophyta,Liliopsida,Asparagales,Orchidaceae,Ophrys,Ophrys bombyliflora,EXACT
+1361660,Ophrys fusca Link,Eukaryota,Plantae,Tracheophyta,Liliopsida,Asparagales,Orchidaceae,Ophrys,Ophrys fusca,EXACT
+1361663,Ophrys lutea Cav.,Eukaryota,Plantae,Tracheophyta,Liliopsida,Asparagales,Orchidaceae,Ophrys,Ophrys lutea,EXACT
+1361666,Ophrys scolopax Cav.,Eukaryota,Plantae,Tracheophyta,Liliopsida,Asparagales,Orchidaceae,Ophrys,Ophrys scolopax,EXACT
+1361668,Ophrys speculum Link,Eukaryota,Plantae,Tracheophyta,Liliopsida,Asparagales,Orchidaceae,Ophrys,Ophrys speculum,EXACT
+1361672,Ophrys tenthredinifera Willd.,Eukaryota,Plantae,Tracheophyta,Liliopsida,Asparagales,Orchidaceae,Ophrys,Ophrys tenthredinifera,EXACT
+1361704,Groenlandia densa (L.) Fourr.,Eukaryota,Plantae,Tracheophyta,Liliopsida,Alismatales,Potamogetonaceae,Groenlandia,Groenlandia densa,EXACT
+1361745,Myosoton aquaticum (L.) Moench,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Caryophyllales,Caryophyllaceae,Stellaria,Stellaria aquatica,EXACT
+1361759,Cirsium palustre (L.) Scop.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Asterales,Asteraceae,Cirsium,Cirsium palustre,EXACT
+1361823,Lamium galeobdolon (L.) L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Lamiales,Lamiaceae,Lamium,Lamium galeobdolon,EXACT
+1361824,Lavandula angustifolia Mill.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Lamiales,Lamiaceae,Lavandula,Lavandula angustifolia,EXACT
+1361847,Casuarina cunninghamiana Miq.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fagales,Casuarinaceae,Casuarina,Casuarina cunninghamiana,EXACT
+1361850,Trifolium rubens L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fabales,Fabaceae,Trifolium,Trifolium rubens,EXACT
+1361891,Falcaria vulgaris Bernh.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Apiales,Apiaceae,Falcaria,Falcaria vulgaris,EXACT
+1362024,Hypericum triquetrifolium Turra,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Malpighiales,Hypericaceae,Hypericum,Hypericum triquetrifolium,EXACT
+1362064,Wigandia caracasana Kunth,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Boraginales,Namaceae,Wigandia,Wigandia urens,EXACT
+1362080,Nymphaea lotus L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Nymphaeales,Nymphaeaceae,Nymphaea,Nymphaea lotus,EXACT
+1362192,Sedum villosum L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Saxifragales,Crassulaceae,Sedum,Sedum villosum,EXACT
+1362294,Epipactis helleborine (L.) Crantz,Eukaryota,Plantae,Tracheophyta,Liliopsida,Asparagales,Orchidaceae,Epipactis,Epipactis helleborine,EXACT
+1362385,Thesium humifusum DC.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Santalales,Thesiaceae,Thesium,Thesium humifusum,EXACT
+1362398,Acacia etbaica Schweinf.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fabales,Fabaceae,Vachellia,Vachellia etbaica,EXACT
+1362434,Centranthus angustifolius (Mill.) DC.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Dipsacales,Caprifoliaceae,Centranthus,Centranthus angustifolius,EXACT
+1362435,Centranthus lecoqii Jord.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Dipsacales,Caprifoliaceae,Centranthus,Centranthus lecoqii,EXACT
+1362489,Sedum anglicum Huds.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Saxifragales,Crassulaceae,Sedum,Sedum anglicum,EXACT
+1362490,Sedum rupestre L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Saxifragales,Crassulaceae,Petrosedum,Petrosedum rupestre,EXACT
+1362516,Ophrys insectifera L.,Eukaryota,Plantae,Tracheophyta,Liliopsida,Asparagales,Orchidaceae,Ophrys,Ophrys insectifera,EXACT
+1362582,Freesia refracta (Jacq.) Klatt,Eukaryota,Plantae,Tracheophyta,Liliopsida,Asparagales,Iridaceae,Freesia,Freesia refracta,EXACT
+1362834,Diatelia tuberaria (L.) Demoly,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Malvales,Cistaceae,Tuberaria,Tuberaria lignosa,EXACT
+1362927,Tradescantia pallida (Rose) D.R. Hunt,Eukaryota,Plantae,Tracheophyta,Liliopsida,Commelinales,Commelinaceae,Tradescantia,Tradescantia pallida,EXACT
+1362928,Cenchrus longispinus (Hack.) Fernald,Eukaryota,Plantae,Tracheophyta,Liliopsida,Poales,Poaceae,Cenchrus,Cenchrus longispinus,EXACT
+1362954,Schefflera actinophylla (Endl.) Harms,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Apiales,Araliaceae,Heptapleurum,Heptapleurum actinophyllum,EXACT
+1363016,Cenchrus clandestinus (Hochst. ex Chiov.) Morrone,Eukaryota,Plantae,Tracheophyta,Liliopsida,Poales,Poaceae,Cenchrus,Cenchrus clandestinus,EXACT
+1363019,Cenchrus purpureus (Schumach.) Morrone,Eukaryota,Plantae,Tracheophyta,Liliopsida,Poales,Poaceae,Cenchrus,Cenchrus purpureus,EXACT
+1363021,Cenchrus setaceus (Forssk.) Morrone,Eukaryota,Plantae,Tracheophyta,Liliopsida,Poales,Poaceae,Cenchrus,Cenchrus setaceus,EXACT
+1363110,Anemone hortensis L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Ranunculales,Ranunculaceae,Anemone,Anemone hortensis,EXACT
+1363117,Tradescantia cerinthoides Kunth,Eukaryota,Plantae,Tracheophyta,Liliopsida,Commelinales,Commelinaceae,Tradescantia,Tradescantia cerinthoides,EXACT
+1363126,Papaver argemone L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Ranunculales,Papaveraceae,Roemeria,Roemeria argemone,EXACT
+1363127,Papaver hybridum L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Ranunculales,Papaveraceae,Roemeria,Roemeria hispida,EXACT
+1363128,Papaver rhoeas L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Ranunculales,Papaveraceae,Papaver,Papaver rhoeas,EXACT
+1363129,Papaver dubium L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Ranunculales,Papaveraceae,Papaver,Papaver dubium,EXACT
+1363130,Papaver somniferum L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Ranunculales,Papaveraceae,Papaver,Papaver somniferum,EXACT
+1363227,Daucus carota L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Apiales,Apiaceae,Daucus,Daucus carota,EXACT
+1363336,Smilax aspera L.,Eukaryota,Plantae,Tracheophyta,Liliopsida,Liliales,Smilacaceae,Smilax,Smilax aspera,EXACT
+1363343,Aizoon canariense L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Caryophyllales,Aizoaceae,Aizoon,Aizoon canariense,EXACT
+1363359,Zannichellia palustris L.,Eukaryota,Plantae,Tracheophyta,Liliopsida,Alismatales,Potamogetonaceae,Zannichellia,Zannichellia palustris,EXACT
+1363451,Secale cereale L.,Eukaryota,Plantae,Tracheophyta,Liliopsida,Poales,Poaceae,Secale,Secale cereale,EXACT
+1363463,Cenchrus ciliaris L.,Eukaryota,Plantae,Tracheophyta,Liliopsida,Poales,Poaceae,Cenchrus,Cenchrus ciliaris,EXACT
+1363464,Cenchrus echinatus L.,Eukaryota,Plantae,Tracheophyta,Liliopsida,Poales,Poaceae,Cenchrus,Cenchrus echinatus,EXACT
+1363489,Phalaris aquatica L.,Eukaryota,Plantae,Tracheophyta,Liliopsida,Poales,Poaceae,Phalaris,Phalaris aquatica,EXACT
+1363490,Phalaris arundinacea L.,Eukaryota,Plantae,Tracheophyta,Liliopsida,Poales,Poaceae,Phalaris,Phalaris arundinacea,EXACT
+1363491,Phalaris canariensis L.,Eukaryota,Plantae,Tracheophyta,Liliopsida,Poales,Poaceae,Phalaris,Phalaris canariensis,EXACT
+1363492,Phalaris minor Retz.,Eukaryota,Plantae,Tracheophyta,Liliopsida,Poales,Poaceae,Phalaris,Phalaris minor,EXACT
+1363493,Phalaris paradoxa L.,Eukaryota,Plantae,Tracheophyta,Liliopsida,Poales,Poaceae,Phalaris,Phalaris paradoxa,EXACT
+1363613,Sedum hispanicum L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Saxifragales,Crassulaceae,Sedum,Sedum hispanicum,EXACT
+1363688,Crotalaria juncea L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fabales,Fabaceae,Crotalaria,Crotalaria juncea,EXACT
+1363699,Lupinus angustifolius L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fabales,Fabaceae,Lupinus,Lupinus angustifolius,EXACT
+1363700,Lupinus luteus L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fabales,Fabaceae,Lupinus,Lupinus luteus,EXACT
+1363701,Lupinus pilosus L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fabales,Fabaceae,Lupinus,Lupinus pilosus,EXACT
+1363703,Lupinus albus L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fabales,Fabaceae,Lupinus,Lupinus albus,EXACT
+1363735,Trifolium alexandrinum L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fabales,Fabaceae,Trifolium,Trifolium alexandrinum,EXACT
+1363737,Trifolium dubium Sibth.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fabales,Fabaceae,Trifolium,Trifolium dubium,EXACT
+1363738,Trifolium glomeratum L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fabales,Fabaceae,Trifolium,Trifolium glomeratum,EXACT
+1363739,Trifolium nigrescens Viv.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fabales,Fabaceae,Trifolium,Trifolium nigrescens,EXACT
+1363740,Trifolium repens L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fabales,Fabaceae,Trifolium,Trifolium repens,EXACT
+1363743,Dalbergia melanoxylon Guill. & Perr.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fabales,Fabaceae,Dalbergia,Dalbergia melanoxylon,EXACT
+1363749,Melilotus indicus (L.) All.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fabales,Fabaceae,Melilotus,Melilotus indicus,EXACT
+1363750,Melilotus officinalis (L.) Pall.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fabales,Fabaceae,Melilotus,Melilotus officinalis,EXACT
+1363764,Acacia dealbata Link,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fabales,Fabaceae,Acacia,Acacia dealbata,EXACT
+1363769,Acacia longifolia (Andrews) Willd.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fabales,Fabaceae,Acacia,Acacia longifolia,EXACT
+1363770,Acacia mearnsii De Wild.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fabales,Fabaceae,Acacia,Acacia mearnsii,EXACT
+1363772,Acacia pycnantha Benth.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fabales,Fabaceae,Acacia,Acacia pycnantha,EXACT
+1363778,Acacia retinodes Schltdl.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fabales,Fabaceae,Acacia,Acacia retinodes,EXACT
+1363871,Barbarea verna (Mill.) Asch.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Brassicales,Brassicaceae,Barbarea,Barbarea verna,EXACT
+1363872,Barbarea intermedia Boreau,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Brassicales,Brassicaceae,Barbarea,Barbarea intermedia,EXACT
+1363970,Myosurus minimus L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Ranunculales,Ranunculaceae,Myosurus,Myosurus minimus,EXACT
+1363991,Fragaria vesca L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Rosales,Rosaceae,Fragaria,Fragaria vesca,EXACT
+1364000,Duchesnea indica (Jacks.) Focke,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Rosales,Rosaceae,Potentilla,Potentilla indica,EXACT
+1364099,Centranthus ruber (L.) DC.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Dipsacales,Caprifoliaceae,Centranthus,Centranthus ruber,EXACT
+1364112,Guizotia abyssinica (L. f.) Cass.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Asterales,Asteraceae,Guizotia,Guizotia abyssinica,EXACT
+1364158,Tagetes minuta L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Asterales,Asteraceae,Tagetes,Tagetes minuta,EXACT
+1364159,Tagetes patula L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Asterales,Asteraceae,Tagetes,Tagetes erecta,EXACT
+1364161,Calendula arvensis (Vaill.) L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Asterales,Asteraceae,Calendula,Calendula arvensis,EXACT
+1364164,Lapsana communis L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Asterales,Asteraceae,Lapsana,Lapsana communis,EXACT
+1364165,Carthamus tinctorius L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Asterales,Asteraceae,Carthamus,Carthamus tinctorius,EXACT
+1364172,Lactuca sativa L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Asterales,Asteraceae,Lactuca,Lactuca sativa,EXACT
+1364173,Lactuca serriola L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Asterales,Asteraceae,Lactuca,Lactuca serriola,EXACT
+1364440,Arthraxon hispidus (Thunb.) Makino,Eukaryota,Plantae,Tracheophyta,Liliopsida,Poales,Poaceae,Arthraxon,Arthraxon hispidus,EXACT
+1364512,Microchloa kunthii Desv.,Eukaryota,Plantae,Tracheophyta,Liliopsida,Poales,Poaceae,Microchloa,Microchloa kunthii,EXACT
+1365712,Harpachne schimperi Hochst. ex A. Rich.,Eukaryota,Plantae,Tracheophyta,Liliopsida,Poales,Poaceae,Harpachne,Harpachne schimperi,EXACT
+1365961,Cedrela odorata L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Sapindales,Meliaceae,Cedrela,Cedrela odorata,EXACT
+1366875,Aeschynomene americana L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fabales,Fabaceae,Aeschynomene,Aeschynomene americana,EXACT
+1366898,Prosopis alba Griseb.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fabales,Fabaceae,Prosopis,Prosopis alba,EXACT
+1366899,Prosopis juliflora (Sw.) DC.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fabales,Fabaceae,Prosopis,Prosopis juliflora,EXACT
+1366997,Crotalaria spectabilis Roth,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fabales,Fabaceae,Crotalaria,Crotalaria spectabilis,EXACT
+1367060,Crotalaria chrysochlora Baker f. ex Harms,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fabales,Fabaceae,Crotalaria,Crotalaria chrysochlora,EXACT
+1367087,Crotalaria deflersii Schweinf.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fabales,Fabaceae,Crotalaria,Crotalaria deflersii,EXACT
+1367267,Crotalaria polysperma Kotschy,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fabales,Fabaceae,Crotalaria,Crotalaria polysperma,EXACT
+1367343,Crotalaria uguenensis Taub.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fabales,Fabaceae,Crotalaria,Crotalaria uguenensis,EXACT
+1367369,Crotalaria verrucosa L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fabales,Fabaceae,Crotalaria,Crotalaria verrucosa,EXACT
+1367431,Lupinus perennis L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fabales,Fabaceae,Lupinus,Lupinus perennis,EXACT
+1367432,Lupinus polyphyllus Lindl.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fabales,Fabaceae,Lupinus,Lupinus polyphyllus,EXACT
+1367781,Dalbergia latifolia Roxb.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fabales,Fabaceae,Dalbergia,Dalbergia latifolia,EXACT
+1367784,Cordyla africana Lour.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fabales,Fabaceae,Cordyla,Cordyla africana,EXACT
+1367921,Acacia xanthophloea Benth.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fabales,Fabaceae,Vachellia,Vachellia xanthophloea,EXACT
+1367938,Acacia drepanolobium Harms ex Y. Sjöstedt,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fabales,Fabaceae,Vachellia,Vachellia drepanolobium,EXACT
+1367949,Acacia hockii De Wild.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fabales,Fabaceae,Vachellia,Vachellia hockii,EXACT
+1367998,Acacia angustissima (Mill.) Kuntze,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fabales,Fabaceae,Acaciella,Acaciella angustissima,EXACT
+1369472,Gomphocarpus integer (N.E. Br.) Bullock,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Gentianales,Apocynaceae,Gomphocarpus,Gomphocarpus integer,EXACT
+1369887,Trachelospermum jasminoides (Lindl.) Lem.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Gentianales,Apocynaceae,Trachelospermum,Trachelospermum jasminoides,EXACT
+1369960,Tradescantia spathacea Sw.,Eukaryota,Plantae,Tracheophyta,Liliopsida,Commelinales,Commelinaceae,Tradescantia,Tradescantia spathacea,EXACT
+1370279,Gymnosporia putterlickioides Loes.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Celastrales,Celastraceae,Gymnosporia,Gymnosporia putterlickioides,EXACT
+1370991,Conostomium kenyense Bremek.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Gentianales,Rubiaceae,Conostomium,Conostomium longitubum,EXACT
+1370993,Conostomium quadrangulare (Rendle) Cufod.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Gentianales,Rubiaceae,Conostomium,Conostomium quadrangulare,EXACT
+1371680,Mussaenda frondosa L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Gentianales,Rubiaceae,Mussaenda,Mussaenda frondosa,EXACT
+1371691,Mussaenda erythrophylla Schumach. & Thonn.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Gentianales,Rubiaceae,Mussaenda,Mussaenda erythrophylla,EXACT
+1372016,Morinda citrifolia L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Gentianales,Rubiaceae,Morinda,Morinda citrifolia,EXACT
+1372602,Pilocarpus racemosus Vahl,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Sapindales,Rutaceae,Pilocarpus,Pilocarpus racemosus,EXACT
+1373151,Pelargonium alchemilloides (L.) L'Hér.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Geraniales,Geraniaceae,Pelargonium,Pelargonium alchemilloides,EXACT
+1373231,Pelargonium quinquelobatum Hochst. ex A. Rich.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Geraniales,Geraniaceae,Pelargonium,Pelargonium quinquelobatum,EXACT
+1373259,Pelargonium glechomoides A. Rich.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Geraniales,Geraniaceae,Pelargonium,Pelargonium glechomoides,EXACT
+1373530,Gynura aurantiaca (Blume) DC.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Asterales,Asteraceae,Gynura,Gynura aurantiaca,EXACT
+1373535,Gynura procumbens (Lour.) Merr.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Asterales,Asteraceae,Gynura,Gynura procumbens,EXACT
+1374048,Tagetes erecta L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Asterales,Asteraceae,Tagetes,Tagetes erecta,EXACT
+1374448,Aspilia mossambicensis (Oliv.) Wild,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Asterales,Asteraceae,Aspilia,Aspilia mossambicensis,EXACT
+1374450,Aspilia pluriseta Schweinf.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Asterales,Asteraceae,Aspilia,Aspilia pluriseta,EXACT
+1374466,Schkuhria pinnata (Lam.) Thell.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Asterales,Asteraceae,Schkuhria,Schkuhria pinnata,EXACT
+1374933,Montanoa hibiscifolia Benth.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Asterales,Asteraceae,Montanoa,Montanoa hibiscifolia,EXACT
+1375776,Acalypha crenata Hochst. ex A. Rich.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Malpighiales,Euphorbiaceae,Acalypha,Acalypha crenata,EXACT
+1375797,Acalypha hispida Burm. f.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Malpighiales,Euphorbiaceae,Acalypha,Acalypha hispida,EXACT
+1375895,Phyllanthus fischeri Pax,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Malpighiales,Phyllanthaceae,Phyllanthus,Phyllanthus fischeri,EXACT
+1375954,Phyllanthus suffrutescens Pax,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Malpighiales,Phyllanthaceae,Phyllanthus,Phyllanthus suffrutescens,EXACT
+1375965,Phyllanthus acidus (L.) Skeels,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Malpighiales,Phyllanthaceae,Phyllanthus,Phyllanthus acidus,EXACT
+1375966,Phyllanthus amarus Schumach. & Thonn.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Malpighiales,Phyllanthaceae,Phyllanthus,Phyllanthus amarus,EXACT
+1376366,Triadica sebifera (L.) Small,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Malpighiales,Euphorbiaceae,Triadica,Triadica sebifera,EXACT
+1376703,Petiveria alliacea L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Caryophyllales,Phytolaccaceae,Petiveria,Petiveria alliacea,EXACT
+1376726,Peperomia pellucida (L.) Kunth,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Piperales,Piperaceae,Peperomia,Peperomia pellucida,EXACT
+1379303,Guaiacum officinale L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Zygophyllales,Zygophyllaceae,Guaiacum,Guaiacum officinale,EXACT
+1379513,Hypericum annulatum Moris,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Malpighiales,Hypericaceae,Hypericum,Hypericum annulatum,EXACT
+1379556,Mussaenda philippica A. Rich.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Gentianales,Rubiaceae,Mussaenda,Mussaenda philippica,EXACT
+1379585,Wigandia urens (Ruiz & Pav.) Kunth,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Boraginales,Namaceae,Wigandia,Wigandia urens,EXACT
+1380874,Boscia mossambicensis Klotzsch,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Brassicales,Capparaceae,Boscia,Boscia mossambicensis,EXACT
+1380904,Boscia coriacea Pax,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Brassicales,Capparaceae,Boscia,Boscia coriacea,EXACT
+1381173,Mecardonia procumbens (Mill.) Small,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Lamiales,Plantaginaceae,Mecardonia,Mecardonia procumbens,EXACT
+1381468,Browallia americana L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Solanales,Solanaceae,Browallia,Browallia americana,EXACT
+1382099,Acacia mangium Willd.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fabales,Fabaceae,Acacia,Acacia mangium,EXACT
+1383149,Casuarina equisetifolia L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fagales,Casuarinaceae,Casuarina,Casuarina equisetifolia,EXACT
+1383772,Aristea abyssinica Pax,Eukaryota,Plantae,Tracheophyta,Liliopsida,Asparagales,Iridaceae,Aristea,Aristea abyssinica,EXACT
+1383774,Aristea ecklonii Baker,Eukaryota,Plantae,Tracheophyta,Liliopsida,Asparagales,Iridaceae,Aristea,Aristea ecklonii,EXACT
+1384199,Erianthemum dregei (Eckl. & Zeyh.) Tiegh.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Santalales,Loranthaceae,Erianthemum,Erianthemum dregei,EXACT
+1384482,Cucurbita ficifolia Bouché,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Cucurbitales,Cucurbitaceae,Cucurbita,Cucurbita ficifolia,EXACT
+1384485,Cucurbita pepo L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Cucurbitales,Cucurbitaceae,Cucurbita,Cucurbita pepo,EXACT
+1384497,Luffa acutangula (L.) Roxb.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Cucurbitales,Cucurbitaceae,Luffa,Luffa acutangula,EXACT
+1384499,Lagenaria siceraria (Molina) Standl.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Cucurbitales,Cucurbitaceae,Lagenaria,Lagenaria siceraria,EXACT
+1384500,Lagenaria sphaerica (Sond.) Naudin,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Cucurbitales,Cucurbitaceae,Lagenaria,Lagenaria sphaerica,EXACT
+1384760,Asystasia riparia Lindau,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Lamiales,Acanthaceae,Asystasia,Asystasia riparia,EXACT
+1385700,Barringtonia asiatica (L.) Kurz,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Ericales,Lecythidaceae,Barringtonia,Barringtonia asiatica,EXACT
+1385701,Couroupita guianensis Aubl.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Ericales,Lecythidaceae,Couroupita,Couroupita guianensis,EXACT
+1385749,Asystasia charmian S. Moore,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Lamiales,Acanthaceae,Asystasia,Asystasia charmian,EXACT
+1385853,Raphia farinifera (Gaertn.) Hyl.,Eukaryota,Plantae,Tracheophyta,Liliopsida,Arecales,Arecaceae,Raphia,Raphia farinifera,EXACT
+1385937,Zamioculcas zamiifolia (Lodd.) Engl.,Eukaryota,Plantae,Tracheophyta,Liliopsida,Alismatales,Araceae,Zamioculcas,Zamioculcas zamiifolia,EXACT
+1387107,Kniphofia linearifolia Baker,Eukaryota,Plantae,Tracheophyta,Liliopsida,Asparagales,Asphodelaceae,Kniphofia,Kniphofia linearifolia,EXACT
+1387284,Smilax anceps Willd.,Eukaryota,Plantae,Tracheophyta,Liliopsida,Liliales,Smilacaceae,Smilax,Smilax anceps,EXACT
+1387687,Vanilla planifolia Andrews,Eukaryota,Plantae,Tracheophyta,Liliopsida,Asparagales,Orchidaceae,Vanilla,Vanilla planifolia,EXACT
+1387727,Ansellia africana Lindl.,Eukaryota,Plantae,Tracheophyta,Liliopsida,Asparagales,Orchidaceae,Ansellia,Ansellia africana,EXACT
+1388905,Hypericum balearicum L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Malpighiales,Hypericaceae,Hypericum,Hypericum balearicum,EXACT
+1388911,Ophrys druentica P.Delforge & Viglione,Eukaryota,Plantae,Tracheophyta,Liliopsida,Asparagales,Orchidaceae,Ophrys,Ophrys holosericea,EXACT
+1389016,Macrosyringion longiflorum (Vohl) Rothm.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Lamiales,Orobanchaceae,Odontites,Odontites longiflorus,EXACT
+1389031,Pyracantha koidzumii (Hayata) Rehder,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Rosales,Rosaceae,Pyracantha,Pyracantha koidzumii,EXACT
+1389044,Lactuca plumieri (L.) Gren. & Godr.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Asterales,Asteraceae,Lactuca,Lactuca plumieri,EXACT
+1389078,Aizoanthemum hispanicum (L.) H.E.K.Hartmann,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Caryophyllales,Aizoaceae,Aizoanthemopsis,Aizoanthemopsis hispanica,EXACT
+1389230,Phedimus aizoon (L.) 't Hart,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Saxifragales,Crassulaceae,Phedimus,Phedimus aizoon,EXACT
+1389231,Phedimus spurius (M.Bieb) 't Hart,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Saxifragales,Crassulaceae,Phedimus,Phedimus spurius,EXACT
+1389294,Nephrolepis cordifolia (L.) C.Presl,Eukaryota,Plantae,Tracheophyta,Polypodiopsida,Polypodiales,Nephrolepidaceae,Nephrolepis,Nephrolepis cordifolia,EXACT
+1389297,Cereus jamacaru DC.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Caryophyllales,Cactaceae,Cereus,Cereus jamacaru,EXACT
+1389307,Sedum pachyphyllum Rose,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Saxifragales,Crassulaceae,Sedum,Sedum pachyphyllum,EXACT
+1389308,Sedum dendroideum Moc. & Sessé ex DC.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Saxifragales,Crassulaceae,Sedum,Sedum dendroideum,EXACT
+1389426,Liriodendron chinensis (Hemsl.) Sarg.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Magnoliales,Magnoliaceae,Liriodendron,Liriodendron chinense,FUZZY
+1389442,Atocion rupestre (L.) B.Oxelman,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Caryophyllales,Caryophyllaceae,Atocion,Atocion rupestre,EXACT
+1389492,Tagetes tenuifolia Cav.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Asterales,Asteraceae,Tagetes,Tagetes tenuifolia,EXACT
+1389510,Aegopodium podagraria L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Apiales,Apiaceae,Aegopodium,Aegopodium podagraria,EXACT
+1389553,Acacia melanoxylon R.Br.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fabales,Fabaceae,Acacia,Acacia melanoxylon,EXACT
+1389567,Acacia saligna (Labill.) H.L.Wendl.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fabales,Fabaceae,Acacia,Acacia saligna,EXACT
+1389628,Patzkea paniculata (L.) G.H.Loos,Eukaryota,Plantae,Tracheophyta,Liliopsida,Poales,Poaceae,Patzkea,Patzkea paniculata,EXACT
+1389630,Perovskia abrotanoides Kar.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Lamiales,Lamiaceae,Salvia,Salvia abrotanoides,EXACT
+1389633,Ophrys occidentalis (Scappaticci) Scappaticci & M.Demange,Eukaryota,Plantae,Tracheophyta,Liliopsida,Asparagales,Orchidaceae,Ophrys,Ophrys arachnitiformis,EXACT
+1389921,Erechtites hieraciifolius (L.) Raf. ex DC.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Asterales,Asteraceae,Erechtites,Erechtites hieraciifolius,EXACT
+1389966,Cenchrus longisetus M.C.Johnst.,Eukaryota,Plantae,Tracheophyta,Liliopsida,Poales,Poaceae,Cenchrus,Cenchrus longisetus,EXACT
+1390617,Nothofagus obliqua (Mirb.) Oerst.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fagales,Nothofagaceae,Nothofagus,Nothofagus obliqua,EXACT
+1390637,Calendula arvensis L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Asterales,Asteraceae,Calendula,Calendula arvensis,EXACT
+1390956,Carthamus carduncellus L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Asterales,Asteraceae,Carduncellus,Carduncellus monspelliensium,EXACT
+1390957,Carthamus mitissimus L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Asterales,Asteraceae,Carduncellus,Carduncellus mitissimus,EXACT
+1391110,Chaerophyllum aureum L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Apiales,Apiaceae,Chaerophyllum,Chaerophyllum aureum,EXACT
+1391112,Chaerophyllum hirsutum L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Apiales,Apiaceae,Chaerophyllum,Chaerophyllum hirsutum,EXACT
+1391113,Chaerophyllum villarsii W.D.J.Koch,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Apiales,Apiaceae,Chaerophyllum,Chaerophyllum villarsii,EXACT
+1391167,Cirsium alsophilum (Pollini) Greuter,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Asterales,Asteraceae,Cirsium,Cirsium alsophilum,EXACT
+1391184,Cirsium canum (L.) All.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Asterales,Asteraceae,Cirsium,Cirsium canum,EXACT
+1391190,Cirsium dissectum (L.) Hill,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Asterales,Asteraceae,Cirsium,Cirsium dissectum,EXACT
+1391192,Cirsium eriophorum (L.) Scop.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Asterales,Asteraceae,Lophiolepis,Lophiolepis eriophora,EXACT
+1391193,Cirsium erisithales (Jacq.) Scop.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Asterales,Asteraceae,Cirsium,Cirsium erisithales,EXACT
+1391197,Cirsium ferox (L.) DC.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Asterales,Asteraceae,Lophiolepis,Lophiolepis ferox,EXACT
+1391198,Cirsium filipendulum Lange,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Asterales,Asteraceae,Cirsium,Cirsium filipendulum,EXACT
+1391206,Cirsium glabrum DC.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Asterales,Asteraceae,Cirsium,Cirsium glabrum,EXACT
+1391209,Cirsium heterophyllum (L.) Hill,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Asterales,Asteraceae,Cirsium,Cirsium heterophyllum,EXACT
+1391221,Cirsium morisianum Rchb.f.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Asterales,Asteraceae,Lophiolepis,Lophiolepis morisiana,EXACT
+1391226,Cirsium oleraceum (L.) Scop.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Asterales,Asteraceae,Cirsium,Cirsium oleraceum,EXACT
+1391235,Cirsium rivulare (Jacq.) All.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Asterales,Asteraceae,Cirsium,Cirsium rivulare,EXACT
+1391250,Cirsium tuberosum (L.) All.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Asterales,Asteraceae,Cirsium,Cirsium tuberosum,EXACT
+1391326,Collomia grandiflora Douglas ex Lindl.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Ericales,Polemoniaceae,Collomia,Collomia grandiflora,EXACT
+1391483,Cucurbita maxima Duchesne,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Cucurbitales,Cucurbitaceae,Cucurbita,Cucurbita maxima,EXACT
+1391498,Cymbalaria aequitriloba (Viv.) A.Chev.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Lamiales,Plantaginaceae,Cymbalaria,Cymbalaria aequitriloba,EXACT
+1391499,Cymbalaria hepaticifolia (Poir.) Wettst.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Lamiales,Plantaginaceae,Cymbalaria,Cymbalaria hepaticifolia,EXACT
+1391529,Cytinus hypocistis (L.) L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Malvales,Cytinaceae,Cytinus,Cytinus hypocistis,EXACT
+1391530,Cytinus ruber Fritsch,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Malvales,Cytinaceae,Cytinus,Cytinus ruber,EXACT
+1391648,Daphne alpina L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Malvales,Thymelaeaceae,Daphne,Daphne alpina,EXACT
+1391649,Daphne cneorum L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Malvales,Thymelaeaceae,Daphne,Daphne cneorum,EXACT
+1391652,Daphne mezereum L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Malvales,Thymelaeaceae,Daphne,Daphne mezereum,EXACT
+1391654,Daphne striata Tratt.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Malvales,Thymelaeaceae,Daphne,Daphne striata,EXACT
+1391762,Dorotheanthus bellidiformis (Burm.f.) N.E.Br.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Caryophyllales,Aizoaceae,Cleretum,Cleretum bellidiforme,EXACT
+1391797,Dryas octopetala L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Rosales,Rosaceae,Dryas,Dryas octopetala,EXACT
+1391805,Dryopteris carthusiana (Vill.) H.P.Fuchs,Eukaryota,Plantae,Tracheophyta,Polypodiopsida,Polypodiales,Dryopteridaceae,Dryopteris,Dryopteris carthusiana,EXACT
+1391807,Dryopteris cristata (L.) A.Gray,Eukaryota,Plantae,Tracheophyta,Polypodiopsida,Polypodiales,Dryopteridaceae,Dryopteris,Dryopteris cristata,EXACT
+1391809,Dryopteris dilatata (Hoffm.) A.Gray,Eukaryota,Plantae,Tracheophyta,Polypodiopsida,Polypodiales,Dryopteridaceae,Dryopteris,Dryopteris dilatata,EXACT
+1391810,Dryopteris expansa (C.Presl) Fraser-Jenk. & Jermy,Eukaryota,Plantae,Tracheophyta,Polypodiopsida,Polypodiales,Dryopteridaceae,Dryopteris,Dryopteris expansa,EXACT
+1391821,Dryopteris villarii (Bellardi) Woyn. ex Schinz & Thell.,Eukaryota,Plantae,Tracheophyta,Polypodiopsida,Polypodiales,Dryopteridaceae,Dryopteris,Dryopteris villarii,EXACT
+1391868,Empetrum nigrum L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Ericales,Ericaceae,Empetrum,Empetrum nigrum,EXACT
+1391953,Epipactis atrorubens (Hoffm.) Besser,Eukaryota,Plantae,Tracheophyta,Liliopsida,Asparagales,Orchidaceae,Epipactis,Epipactis atrorubens,EXACT
+1391960,Epipactis leptochila (Godfery) Godfery,Eukaryota,Plantae,Tracheophyta,Liliopsida,Asparagales,Orchidaceae,Epipactis,Epipactis leptochila,EXACT
+1391961,Epipactis microphylla (Ehrh.) Sw.,Eukaryota,Plantae,Tracheophyta,Liliopsida,Asparagales,Orchidaceae,Epipactis,Epipactis microphylla,EXACT
+1391962,Epipactis muelleri Godfery,Eukaryota,Plantae,Tracheophyta,Liliopsida,Asparagales,Orchidaceae,Epipactis,Epipactis muelleri,EXACT
+1391963,Epipactis palustris (L.) Crantz,Eukaryota,Plantae,Tracheophyta,Liliopsida,Asparagales,Orchidaceae,Epipactis,Epipactis palustris,EXACT
+1391964,Epipactis phyllanthes G.E.Sm.,Eukaryota,Plantae,Tracheophyta,Liliopsida,Asparagales,Orchidaceae,Epipactis,Epipactis phyllanthes,EXACT
+1391967,Epipactis purpurata Sm.,Eukaryota,Plantae,Tracheophyta,Liliopsida,Asparagales,Orchidaceae,Epipactis,Epipactis purpurata,EXACT
+1392093,Erucastrum gallicum (Willd.) O.E.Schulz,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Brassicales,Brassicaceae,Erucastrum,Erucastrum gallicum,EXACT
+1392094,Erucastrum incanum (L.) W.D.J.Koch,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Brassicales,Brassicaceae,Hirschfeldia,Hirschfeldia incana,EXACT
+1392096,Erucastrum nasturtiifolium (Poir.) O.E.Schulz,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Brassicales,Brassicaceae,Erucastrum,Erucastrum nasturtiifolium,EXACT
+1392254,Fedia graciliflora Fisch. & C.A.Mey.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Dipsacales,Caprifoliaceae,Fedia,Fedia graciliflora,EXACT
+1392361,Fragaria moschata Weston,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Rosales,Rosaceae,Fragaria,Fragaria moschata,EXACT
+1392365,Freesia x hybrida L.H.Bailey,Eukaryota,Plantae,Tracheophyta,Liliopsida,Asparagales,Iridaceae,Freesia,Freesia kewensis,EXACT
+1392418,Galega orientalis Lam.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fabales,Fabaceae,Galega,Galega orientalis,EXACT
+1392475,Alliaria petiolata (M.Bieb.) Cavara & Grande,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Brassicales,Brassicaceae,Alliaria,Alliaria petiolata,EXACT
+1392601,Geropogon hybridus (L.) Sch.Bip.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Asterales,Asteraceae,Geropogon,Geropogon hybridus,EXACT
+1392653,Gomphocarpus fruticosus (L.) R.Br.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Gentianales,Apocynaceae,Gomphocarpus,Gomphocarpus physocarpus,EXACT
+1392654,Gomphocarpus physocarpus E.Mey.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Gentianales,Apocynaceae,Gomphocarpus,Gomphocarpus physocarpus,EXACT
+1392658,Guizotia abyssinica (L.f.) Cass.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Asterales,Asteraceae,Guizotia,Guizotia abyssinica,EXACT
+1392689,Hebe andersonii (Lindl. & Paxton) Cockayne,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Lamiales,Plantaginaceae,Veronica,Veronica andersonii,EXACT
+1392690,Hebe brachysiphon Summerh.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Lamiales,Plantaginaceae,Veronica,Veronica brachysiphon,EXACT
+1392691,Hebe ochracea Ashwin,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Lamiales,Plantaginaceae,Veronica,Veronica ochracea,EXACT
+1392695,Hebe salicifolia (G.Forst.) Pennell,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Lamiales,Plantaginaceae,Veronica,Veronica salicifolia,EXACT
+1392730,Helicodiceros muscivorus (L.f.) Engl.,Eukaryota,Plantae,Tracheophyta,Liliopsida,Alismatales,Araceae,Helicodiceros,Helicodiceros muscivorus,EXACT
+1392777,Hippophae rhamnoides L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Rosales,Elaeagnaceae,Hippophae,Hippophae rhamnoides,EXACT
+1393241,Hypericum calycinum L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Malpighiales,Hypericaceae,Hypericum,Hypericum calycinum,EXACT
+1393242,Hypericum coris L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Malpighiales,Hypericaceae,Hypericum,Hypericum coris,EXACT
+1393245,Hypericum elodes L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Malpighiales,Hypericaceae,Hypericum,Hypericum elodes,EXACT
+1393248,Hypericum x inodorum Mill.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Malpighiales,Hypericaceae,Hypericum,Hypericum inodorum,EXACT
+1393250,Hypericum maculatum Crantz,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Malpighiales,Hypericaceae,Hypericum,Hypericum maculatum,EXACT
+1393253,Hypericum nummularium L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Malpighiales,Hypericaceae,Hypericum,Hypericum nummularium,EXACT
+1393254,Hypericum pulchrum L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Malpighiales,Hypericaceae,Hypericum,Hypericum pulchrum,EXACT
+1393257,Hypericum richeri Vill.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Malpighiales,Hypericaceae,Hypericum,Hypericum richeri,EXACT
+1393294,Dierama pulcherrimum (Hook.f.) Baker,Eukaryota,Plantae,Tracheophyta,Liliopsida,Asparagales,Iridaceae,Dierama,Dierama pulcherrimum,EXACT
+1393322,Iva xanthiifolia Nutt.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Asterales,Asteraceae,Cyclachaena,Cyclachaena xanthiifolia,EXACT
+1393393,Kniphofia uvaria (L.) Hook.,Eukaryota,Plantae,Tracheophyta,Liliopsida,Asparagales,Asphodelaceae,Kniphofia,Kniphofia uvaria,EXACT
+1393414,Lactuca alpina (L.) Benth. & Hook.f.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Asterales,Asteraceae,Lactuca,Lactuca alpina,EXACT
+1393416,Lactuca macrophylla (Willd.) A.Gray,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Asterales,Asteraceae,Lactuca,Lactuca macrophylla,EXACT
+1393418,Lactuca viminea (L.) J.Presl & C.Presl,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Asterales,Asteraceae,Lactuca,Lactuca viminea,EXACT
+1393423,Lamium album L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Lamiales,Lamiaceae,Lamium,Lamium album,EXACT
+1393425,Lamium maculatum (L.) L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Lamiales,Lamiaceae,Lamium,Lamium maculatum,EXACT
+1393449,Lathraea clandestina L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Lamiales,Orobanchaceae,Lathraea,Lathraea clandestina,EXACT
+1393450,Lathraea squamaria L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Lamiales,Orobanchaceae,Lathraea,Lathraea squamaria,EXACT
+1393465,Lavandula x intermedia Emeric ex Loisel.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Lamiales,Lamiaceae,Lavandula,Lavandula intermedia,EXACT
+1393466,Lavandula latifolia Medik.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Lamiales,Lamiaceae,Lavandula,Lavandula latifolia,EXACT
+1393537,Limnanthes douglasii R.Br.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Brassicales,Limnanthaceae,Limnanthes,Limnanthes douglasii,EXACT
+1393614,Liriodendron tulipifera L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Magnoliales,Magnoliaceae,Liriodendron,Liriodendron tulipifera,EXACT
+1393654,Lupinus arboreus Sims,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fabales,Fabaceae,Lupinus,Lupinus arboreus,EXACT
+1393656,Lupinus x regalis Bergmans,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fabales,Fabaceae,Lupinus,Lupinus regalis,EXACT
+1393725,Maianthemum bifolium (L.) F.W.Schmidt,Eukaryota,Plantae,Tracheophyta,Liliopsida,Asparagales,Asparagaceae,Maianthemum,Maianthemum bifolium,EXACT
+1393789,Melilotus altissimus Thuill.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fabales,Fabaceae,Melilotus,Melilotus altissimus,EXACT
+1393792,Melilotus officinalis (L.) Lam.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fabales,Fabaceae,Melilotus,Melilotus officinalis,EXACT
+1393796,Melilotus spicatus (Sm.) Breistr.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fabales,Fabaceae,Melilotus,Melilotus neapolitanus,EXACT
+1393818,Mercurialis ambigua L.f.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Malpighiales,Euphorbiaceae,Mercurialis,Mercurialis annua,EXACT
+1393823,Mercurialis tomentosa L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Malpighiales,Euphorbiaceae,Mercurialis,Mercurialis tomentosa,EXACT
+1393846,Moehringia ciliata (Scop.) Dalla Torre,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Caryophyllales,Caryophyllaceae,Moehringia,Moehringia ciliata,EXACT
+1393850,Moehringia muscosa L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Caryophyllales,Caryophyllaceae,Moehringia,Moehringia muscosa,EXACT
+1393851,Moehringia pentandra J.Gay,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Caryophyllales,Caryophyllaceae,Moehringia,Moehringia pentandra,EXACT
+1393933,Narthecium ossifragum (L.) Huds.,Eukaryota,Plantae,Tracheophyta,Liliopsida,Dioscoreales,Nartheciaceae,Narthecium,Narthecium ossifragum,EXACT
+1393945,"Neotinea lactea (Poir.) R.M.Bateman, Pridgeon & M.W.Chase",Eukaryota,Plantae,Tracheophyta,Liliopsida,Asparagales,Orchidaceae,Neotinea,Neotinea lactea,EXACT
+1393946,"Neotinea ustulata (L.) R.M.Bateman, Pridgeon & M.W.Chase",Eukaryota,Plantae,Tracheophyta,Liliopsida,Asparagales,Orchidaceae,Neotinea,Neotinea ustulata,EXACT
+1393965,Noccaea caerulescens (J.Presl & C.Presl) F.K.Mey.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Brassicales,Brassicaceae,Noccaea,Noccaea caerulescens,EXACT
+1393967,Noccaea montana (L.) F.K.Mey.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Brassicales,Brassicaceae,Noccaea,Noccaea montana,EXACT
+1393968,Noccaea rotundifolia (L.) Moench,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Brassicales,Brassicaceae,Noccaea,Noccaea rotundifolia,EXACT
+1393980,Nymphaea candida C.Presl,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Nymphaeales,Nymphaeaceae,Nymphaea,Nymphaea candida,EXACT
+1393981,Nymphoides peltata (S.G.Gmel.) Kuntze,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Asterales,Menyanthaceae,Nymphoides,Nymphoides peltata,EXACT
+1394072,Ophrys arachnitiformis Gren. & M.Philippe,Eukaryota,Plantae,Tracheophyta,Liliopsida,Asparagales,Orchidaceae,Ophrys,Ophrys arachnitiformis,EXACT
+1394073,Ophrys aranifera Huds.,Eukaryota,Plantae,Tracheophyta,Liliopsida,Asparagales,Orchidaceae,Ophrys,Ophrys sphegodes,EXACT
+1394077,Ophrys aveyronensis (J.J.Wood) P.Delforge,Eukaryota,Plantae,Tracheophyta,Liliopsida,Asparagales,Orchidaceae,Ophrys,Ophrys sphegodes,EXACT
+1394078,Ophrys aymoninii (Breistr.) Buttler,Eukaryota,Plantae,Tracheophyta,Liliopsida,Asparagales,Orchidaceae,Ophrys,Ophrys insectifera,EXACT
+1394082,Ophrys bertolonii Moretti,Eukaryota,Plantae,Tracheophyta,Liliopsida,Asparagales,Orchidaceae,Ophrys,Ophrys bertolonii,EXACT
+1394088,Ophrys catalaunica O.Danesch & E.Danesch,Eukaryota,Plantae,Tracheophyta,Liliopsida,Asparagales,Orchidaceae,Ophrys,Ophrys flavicans,EXACT
+1394114,Ophrys exaltata Ten.,Eukaryota,Plantae,Tracheophyta,Liliopsida,Asparagales,Orchidaceae,Ophrys,Ophrys sphegodes,EXACT
+1394120,Ophrys fuciflora (F.W.Schmidt) Moench,Eukaryota,Plantae,Tracheophyta,Liliopsida,Asparagales,Orchidaceae,Ophrys,Ophrys holosericea,EXACT
+1394128,Ophrys incubacea Bianca,Eukaryota,Plantae,Tracheophyta,Liliopsida,Asparagales,Orchidaceae,Ophrys,Ophrys sphegodes,EXACT
+1394143,Ophrys lupercalis Devillers & Devillers-Tersch.,Eukaryota,Plantae,Tracheophyta,Liliopsida,Asparagales,Orchidaceae,Ophrys,Ophrys fusca,EXACT
+1394153,Ophrys morisii (Martelli) Soó,Eukaryota,Plantae,Tracheophyta,Liliopsida,Asparagales,Orchidaceae,Ophrys,Ophrys arachnitiformis,EXACT
+1394164,Ophrys passionis Sennen,Eukaryota,Plantae,Tracheophyta,Liliopsida,Asparagales,Orchidaceae,Ophrys,Ophrys sphegodes,EXACT
+1394169,Ophrys provincialis (Baumann & Künkele) Paulus,Eukaryota,Plantae,Tracheophyta,Liliopsida,Asparagales,Orchidaceae,Ophrys,Ophrys sphegodes,EXACT
+1394183,Ophrys saratoi E.G.Camus,Eukaryota,Plantae,Tracheophyta,Liliopsida,Asparagales,Orchidaceae,Ophrys,Ophrys flavicans,EXACT
+1394189,Ophrys sulcata Devillers & Devillers-Tersch.,Eukaryota,Plantae,Tracheophyta,Liliopsida,Asparagales,Orchidaceae,Ophrys,Ophrys fusca,EXACT
+1394313,Oreopteris limbosperma (Bellardi ex All.) Holub,Eukaryota,Plantae,Tracheophyta,Polypodiopsida,Polypodiales,Thelypteridaceae,Oreopteris,Oreopteris limbosperma,EXACT
+1394378,Anemone x hybrida Paxton,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Ranunculales,Ranunculaceae,Eriocapitella,Eriocapitella hybrida,EXACT
+1394382,Anemone alpina L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Ranunculales,Ranunculaceae,Pulsatilla,Pulsatilla alpina,EXACT
+1394383,Pancratium illyricum L.,Eukaryota,Plantae,Tracheophyta,Liliopsida,Asparagales,Amaryllidaceae,Pancratium,Pancratium illyricum,EXACT
+1394394,Anemone apennina L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Ranunculales,Ranunculaceae,Anemone,Anemone apennina,EXACT
+1394396,Anemone baldensis L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Ranunculales,Ranunculaceae,Anemone,Anemone baldensis,EXACT
+1394399,Papaver alpinum L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Ranunculales,Papaveraceae,Papaver,Papaver alpinum,EXACT
+1394401,Papaver croceum Ledeb.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Ranunculales,Papaveraceae,Papaver,Papaver croceum,EXACT
+1394404,Papaver orientale L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Ranunculales,Papaveraceae,Papaver,Papaver orientale,EXACT
+1394405,Papaver pseudoorientale (Fedde) Medw.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Ranunculales,Papaveraceae,Papaver,Papaver setiferum,EXACT
+1394406,Papaver rhaeticum Leresche,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Ranunculales,Papaveraceae,Papaver,Papaver alpinum,EXACT
+1394418,Anemone halleri All.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Ranunculales,Ranunculaceae,Pulsatilla,Pulsatilla halleri,EXACT
+1394420,Anemone hepatica L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Ranunculales,Ranunculaceae,Hepatica,Hepatica nobilis,EXACT
+1394453,Pelargonium x hybridum (L.) Aiton,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Geraniales,Geraniaceae,Pelargonium,Pelargonium hybr,FUZZY
+1394454,Pelargonium inquinans (L.) Aiton,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Geraniales,Geraniaceae,Pelargonium,Pelargonium inquinans,EXACT
+1394455,Pelargonium peltatum (L.) Aiton,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Geraniales,Geraniaceae,Pelargonium,Pelargonium peltatum,EXACT
+1394457,Anemone montana Hoppe,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Ranunculales,Ranunculaceae,Pulsatilla,Pulsatilla montana,EXACT
+1394460,Anemone nemorosa L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Ranunculales,Ranunculaceae,Anemone,Anemone nemorosa,EXACT
+1394489,Anemone pulsatilla L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Ranunculales,Ranunculaceae,Pulsatilla,Pulsatilla vulgaris,EXACT
+1394498,Anemone rubra Lam.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Ranunculales,Ranunculaceae,Pulsatilla,Pulsatilla rubra,EXACT
+1394502,Phedimus stellatus (L.) Raf.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Saxifragales,Crassulaceae,Phedimus,Phedimus stellatus,EXACT
+1394504,Anemone sylvestris L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Ranunculales,Ranunculaceae,Anemone,Anemone sylvestris,EXACT
+1394508,Anemone trifolia L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Ranunculales,Ranunculaceae,Anemone,Anemone trifolia,EXACT
+1394513,Anemone vernalis L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Ranunculales,Ranunculaceae,Pulsatilla,Pulsatilla vernalis,EXACT
+1394549,Angelica heterocarpa J.Lloyd,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Apiales,Apiaceae,Angelica,Angelica heterocarpa,EXACT
+1394580,Angelica razulii Gouan,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Apiales,Apiaceae,Angelica,Angelica razulii,EXACT
+1394591,Angelica sylvestris L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Apiales,Apiaceae,Angelica,Angelica sylvestris,EXACT
+1394648,Pleurospermum austriacum (L.) Hoffm.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Apiales,Apiaceae,Pleurospermum,Pleurospermum austriacum,EXACT
+1394714,Sasa palmata (Burb.) Camus,Eukaryota,Plantae,Tracheophyta,Liliopsida,Poales,Poaceae,Sasa,Sasa palmata,EXACT
+1394759,Anthericum ramosum L.,Eukaryota,Plantae,Tracheophyta,Liliopsida,Asparagales,Asparagaceae,Anthericum,Anthericum ramosum,EXACT
+1394994,Pyracantha coccinea M.Roem.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Rosales,Rosaceae,Pyracantha,Pyracantha coccinea,EXACT
+1394995,Pyracantha rogersiana (A.B.Jacks.) Coltm.-Rog.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Rosales,Rosaceae,Pyracantha,Pyracantha crenulata,EXACT
+1395391,Holodiscus discolor (Pursh) Maxim.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Rosales,Rosaceae,Holodiscus,Holodiscus discolor,EXACT
+1395720,Sagittaria graminea Michx.,Eukaryota,Plantae,Tracheophyta,Liliopsida,Alismatales,Alismataceae,Sagittaria,Sagittaria graminea,EXACT
+1395721,Sagittaria latifolia Willd.,Eukaryota,Plantae,Tracheophyta,Liliopsida,Alismatales,Alismataceae,Sagittaria,Sagittaria latifolia,EXACT
+1395722,Sagittaria sagittifolia L.,Eukaryota,Plantae,Tracheophyta,Liliopsida,Alismatales,Alismataceae,Sagittaria,Sagittaria sagittifolia,EXACT
+1396133,Diascia rigescens E.Mey. ex Benth.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Lamiales,Scrophulariaceae,Diascia,Diascia rigescens,EXACT
+1396134,Diascia vigilis Hilliard & Burtt,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Lamiales,Scrophulariaceae,Diascia,Diascia vigilis,EXACT
+1396143,Sedum sarmentosum Bunge,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Saxifragales,Crassulaceae,Sedum,Sedum sarmentosum,EXACT
+1396144,Sedum alpestre Vill.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Saxifragales,Crassulaceae,Sedum,Sedum alpestre,EXACT
+1396145,Sedum annuum L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Saxifragales,Crassulaceae,Sedum,Sedum annuum,EXACT
+1396156,Sedum kamtschaticum Fisch. & C.A.Mey.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Saxifragales,Crassulaceae,Phedimus,Sedum kamtschaticum,HIGHERRANK
+1396159,Sedum mexicanum Britton,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Saxifragales,Crassulaceae,Sedum,Sedum mexicanum,EXACT
+1396161,Sedum ochroleucum Chaix,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Saxifragales,Crassulaceae,Petrosedum,Petrosedum ochroleucum,EXACT
+1396165,Sedum sexangulare L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Saxifragales,Crassulaceae,Sedum,Sedum sexangulare,EXACT
+1396708,Metasequoia glyptostroboides Hu & W.C.Cheng,Eukaryota,Plantae,Tracheophyta,Pinopsida,Pinales,Cupressaceae,Metasequoia,Metasequoia glyptostroboides,EXACT
+1396713,Telekia speciosa (Schreb.) Baumg.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Asterales,Asteraceae,Telekia,Telekia speciosa,EXACT
+1396754,Thesium alpinum L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Santalales,Thesiaceae,Thesium,Thesium alpinum,EXACT
+1396758,Thesium linophyllon L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Santalales,Thesiaceae,Thesium,Thesium linophyllon,EXACT
+1396823,Tradescantia x andersoniana F.Ludw. & Rohweder,Eukaryota,Plantae,Tracheophyta,Liliopsida,Commelinales,Commelinaceae,Tradescantia,Tradescantia andersoniana,EXACT
+1396824,Tradescantia virginiana L.,Eukaryota,Plantae,Tracheophyta,Liliopsida,Commelinales,Commelinaceae,Tradescantia,Tradescantia virginiana,EXACT
+1396842,Trifolium alpestre L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fabales,Fabaceae,Trifolium,Trifolium alpestre,EXACT
+1396843,Trifolium alpinum L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fabales,Fabaceae,Trifolium,Trifolium alpinum,EXACT
+1396858,Trifolium pallescens Schreb.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fabales,Fabaceae,Trifolium,Trifolium pallescens,EXACT
+1396867,Trifolium spadiceum L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fabales,Fabaceae,Trifolium,Trifolium spadiceum,EXACT
+1396869,Trifolium thalii Vill.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fabales,Fabaceae,Trifolium,Trifolium thalii,EXACT
+1397208,Viscaria alpina (L.) G.Don,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Caryophyllales,Caryophyllaceae,Viscaria,Viscaria alpina,EXACT
+1397209,Viscaria vulgaris Bernh.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Caryophyllales,Caryophyllaceae,Viscaria,Viscaria vulgaris,EXACT
+1397268,Anemone hupehensis (Lemoine) Lemoine,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Ranunculales,Ranunculaceae,Eriocapitella,Eriocapitella hupehensis,EXACT
+1397269,Anemone vitifolia Buch.-Ham. ex DC.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Ranunculales,Ranunculaceae,Eriocapitella,Eriocapitella vitifolia,EXACT
+1397303,Adenostyles alpina (L.) Bluff & Fingerh.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Asterales,Asteraceae,Adenostyles,Adenostyles alpina,EXACT
+1397305,Alcea biennis Winterl,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Malvales,Malvaceae,Alcea,Alcea biennis,EXACT
+1397311,Anemone narcissiflora L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Ranunculales,Ranunculaceae,Anemonastrum,Anemonastrum narcissiflorum,EXACT
+1397312,Anemone ranunculoides L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Ranunculales,Ranunculaceae,Anemone,Anemone ranunculoides,EXACT
+1397313,Angelica archangelica L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Apiales,Apiaceae,Angelica,Angelica archangelica,EXACT
+1397349,Chaerophyllum bulbosum L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Apiales,Apiaceae,Chaerophyllum,Chaerophyllum bulbosum,EXACT
+1397351,Cirsium acaulon (L.) Scop.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Asterales,Asteraceae,Cirsium,Cirsium acaulon,EXACT
+1397352,Cirsium spinosissimum (L.) Scop.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Asterales,Asteraceae,Cirsium,Cirsium spinosissimum,EXACT
+1397364,"Cymbalaria muralis P.Gaertn., B.Mey. & Scherb.",Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Lamiales,Plantaginaceae,Cymbalaria,Cymbalaria muralis,EXACT
+1397379,Eritrichium nanum (L.) Schrad. ex Gaudin,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Boraginales,Boraginaceae,Eritrichium,Eritrichium nanum,EXACT
+1397387,Fragaria viridis Weston,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Rosales,Rosaceae,Fragaria,Fragaria viridis,EXACT
+1397403,Honckenya peploides (L.) Ehrh.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Caryophyllales,Caryophyllaceae,Honckenya,Honckenya peploides,EXACT
+1397407,Hypericum hyssopifolium Chaix,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Malpighiales,Hypericaceae,Hypericum,Hypericum hyssopifolium,EXACT
+1397408,Hypericum mutilum L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Malpighiales,Hypericaceae,Hypericum,Hypericum mutilum,EXACT
+1397420,Lactuca perennis L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Asterales,Asteraceae,Lactuca,Lactuca perennis,EXACT
+1397491,Sedum atratum L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Saxifragales,Crassulaceae,Sedum,Sedum atratum,EXACT
+1397510,Thesium pyrenaicum Pourr.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Santalales,Thesiaceae,Thesium,Thesium pyrenaicum,EXACT
+1397514,Trifolium medium L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fabales,Fabaceae,Trifolium,Trifolium medium,EXACT
+1397515,Trinia glauca (L.) Dumort.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Apiales,Apiaceae,Trinia,Trinia glauca,EXACT
+1397550,Sedum montanum Perrier & Songeon,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Saxifragales,Crassulaceae,Petrosedum,Petrosedum montanum,EXACT
+1397551,Trifolium badium Schreb.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fabales,Fabaceae,Trifolium,Trifolium badium,EXACT
+1397556,Freesia refracta (Jacq.) Eckl. ex Klatt,Eukaryota,Plantae,Tracheophyta,Liliopsida,Asparagales,Iridaceae,Freesia,Freesia refracta,EXACT
+1397585,Freesia alba (G.L.Mey.) Grumbleton,Eukaryota,Plantae,Tracheophyta,Liliopsida,Asparagales,Iridaceae,Freesia,Freesia alba,EXACT
+1397598,Cobaea scandens Cav.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Ericales,Polemoniaceae,Cobaea,Cobaea scandens,EXACT
+1397613,Fragaria virginiana Duchesne,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Rosales,Rosaceae,Fragaria,Fragaria virginiana,EXACT
+1397841,Anemone pratensis L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Ranunculales,Ranunculaceae,Pulsatilla,Pulsatilla pratensis,EXACT
+1397959,Sagittaria lancifolia L.,Eukaryota,Plantae,Tracheophyta,Liliopsida,Alismatales,Alismataceae,Sagittaria,Sagittaria lancifolia,EXACT
+1398041,"Neotinea tridentata (Scop.) R.M.Bateman, Pridgeon & M.W.Chase",Eukaryota,Plantae,Tracheophyta,Liliopsida,Asparagales,Orchidaceae,Neotinea,Neotinea tridentata,EXACT
+1398111,Adenostyles alliariae (Gouan) A.Kern.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Asterales,Asteraceae,Adenostyles,Adenostyles alliariae,EXACT
+1398125,Ophrys pseudoscolopax (Moggr.) Paulus & Gack,Eukaryota,Plantae,Tracheophyta,Liliopsida,Asparagales,Orchidaceae,Ophrys,Ophrys minuticauda,EXACT
+1398128,Sedum palmeri S.Watson,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Saxifragales,Crassulaceae,Sedum,Sedum palmeri,EXACT
+1398130,Hypericum olympicum L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Malpighiales,Hypericaceae,Hypericum,Hypericum olympicum,EXACT
+1398178,Tradescantia zebrina Bosse,Eukaryota,Plantae,Tracheophyta,Liliopsida,Commelinales,Commelinaceae,Tradescantia,Tradescantia zebrina,EXACT
+1398196,Dryopteris erythrosora (Eaton) Kuntze,Eukaryota,Plantae,Tracheophyta,Polypodiopsida,Polypodiales,Dryopteridaceae,Dryopteris,Dryopteris erythrosora,EXACT
+1398274,Adenostyles leucophylla (Willd.) Rchb.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Asterales,Asteraceae,Adenostyles,Adenostyles leucophylla,EXACT
+1398326,Calycanthus floridus L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Laurales,Calycanthaceae,Calycanthus,Calycanthus floridus,EXACT
+1398333,Phyllanthus niruri L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Malpighiales,Phyllanthaceae,Phyllanthus,Phyllanthus niruri,EXACT
+1398355,Ophrys araneola sensu auct.plur.,Eukaryota,Plantae,Tracheophyta,Liliopsida,Asparagales,Orchidaceae,Ophrys,Ophrys araneola,EXACT
+1398444,Anemone blanda Schott & Kotschy,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Ranunculales,Ranunculaceae,Anemone,Anemone blanda,EXACT
+1398447,Aralia elata (Miq.) Seem.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Apiales,Araliaceae,Aralia,Aralia elata,EXACT
+1398469,Ophrys virescens Philippe,Eukaryota,Plantae,Tracheophyta,Liliopsida,Asparagales,Orchidaceae,Ophrys,Ophrys sphegodes,EXACT
+1398480,Clethra alnifolia L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Ericales,Clethraceae,Clethra,Clethra alnifolia,EXACT
+1398494,Corispermum pallasii Steven,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Caryophyllales,Amaranthaceae,Corispermum,Corispermum pallasii,EXACT
+1398513,Hypericum patulum Thunb.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Malpighiales,Hypericaceae,Hypericum,Hypericum patulum,EXACT
+1398515,Hypericum x hidcoteense Hilling ex Geerinck,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Malpighiales,Hypericaceae,Hypericum,Hypericum hidcoteense,EXACT
+1398526,Lupinus nootkatensis Donn ex Sims,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fabales,Fabaceae,Lupinus,Lupinus nootkatensis,EXACT
+1398567,Smilax rotundifolia L.,Eukaryota,Plantae,Tracheophyta,Liliopsida,Liliales,Smilacaceae,Smilax,Smilax rotundifolia,EXACT
+1398592,Perovskia atriplicifolia Benth.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Lamiales,Lamiaceae,Salvia,Salvia yangii,EXACT
+1398608,Nothofagus antarctica (G.Forst.) Oerst.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fagales,Nothofagaceae,Nothofagus,Nothofagus antarctica,EXACT
+1398615,Iva annua L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Asterales,Asteraceae,Iva,Iva annua,EXACT
+1398700,Dryopteris fragrans (L.) Schott,Eukaryota,Plantae,Tracheophyta,Polypodiopsida,Polypodiales,Dryopteridaceae,Dryopteris,Dryopteris fragrans,EXACT
+1398805,Neotinea conica (Willd.) R.M.Bateman,Eukaryota,Plantae,Tracheophyta,Liliopsida,Asparagales,Orchidaceae,Neotinea,Neotinea conica,EXACT
+1398830,Tetraclinis articulata (Vahl) Mast.,Eukaryota,Plantae,Tracheophyta,Pinopsida,Pinales,Cupressaceae,Tetraclinis,Tetraclinis articulata,EXACT
+1399063,Alcea setosa (Boiss.) Alef.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Malvales,Malvaceae,Alcea,Alcea setosa,EXACT
+1399141,Chaerophyllum aromaticum L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Apiales,Apiaceae,Chaerophyllum,Chaerophyllum aromaticum,EXACT
+1399145,Cucurbita moschata Duchesne,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Cucurbitales,Cucurbitaceae,Cucurbita,Cucurbita moschata,EXACT
+1399157,Daphne sericea Vahl,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Malvales,Thymelaeaceae,Daphne,Daphne sericea,EXACT
+1399231,Lamium orvala L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Lamiales,Lamiaceae,Lamium,Lamium orvala,EXACT
+1399338,Paederota bonarota (L.) L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Lamiales,Plantaginaceae,Paederota,Paederota bonarota,EXACT
+1399384,Rhodothamnus chamaecistus (L.) Rchb.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Ericales,Ericaceae,Rhodothamnus,Rhodothamnus chamaecistus,EXACT
+1399667,Ophrys lunulata Parl.,Eukaryota,Plantae,Tracheophyta,Liliopsida,Asparagales,Orchidaceae,Ophrys,Ophrys lunulata,EXACT
+1399783,Schefflera actinophylla Harms,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Apiales,Araliaceae,Heptapleurum,Heptapleurum actinophyllum,EXACT
+1399803,Astydamia latifolia Baill.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Apiales,Apiaceae,Astydamia,Astydamia latifolia,EXACT
+1399804,Lavandula pinnata Moench,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Lamiales,Lamiaceae,Lavandula,Lavandula dentata,EXACT
+1399920,Angelica atropurpurea L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Apiales,Apiaceae,Angelica,Angelica atropurpurea,EXACT
+1400060,Acacia pravissima F.Muell.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fabales,Fabaceae,Acacia,Acacia pravissima,EXACT
+1400080,Adonis pyrenaica DC.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Ranunculales,Ranunculaceae,Adonis,Adonis pyrenaica,EXACT
+1400081,Adonis vernalis L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Ranunculales,Ranunculaceae,Adonis,Adonis vernalis,EXACT
+1400096,Barbarea rupicola Moris,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Brassicales,Brassicaceae,Barbarea,Barbarea rupicola,EXACT
+1400100,Barbarea vulgaris R.Br.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Brassicales,Brassicaceae,Barbarea,Barbarea vulgaris,EXACT
+1400104,Acacia baileyana F.Muell.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fabales,Fabaceae,Acacia,Acacia baileyana,EXACT
+1400110,Bellium bellidioides L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Asterales,Asteraceae,Bellium,Bellium bellidioides,EXACT
+1400471,Bocoa prouacensis Aubl.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fabales,Fabaceae,Bocoa,Bocoa prouacensis,EXACT
+1400478,Nephrolepis biserrata (Sw.) Schott,Eukaryota,Plantae,Tracheophyta,Polypodiopsida,Polypodiales,Nephrolepidaceae,Nephrolepis,Nephrolepis biserrata,EXACT
+1400798,Vanilla pompona Schiede,Eukaryota,Plantae,Tracheophyta,Liliopsida,Asparagales,Orchidaceae,Vanilla,Vanilla pompona,EXACT
+1400844,Guatteria anteridifera Scharf & Maas,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Magnoliales,Annonaceae,Guatteria,Guatteria anteridifera,EXACT
+1401141,Caraipa densifolia Mart.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Malpighiales,Calophyllaceae,Caraipa,Caraipa densifolia,EXACT
+1401148,Caraipa punctulata Ducke,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Malpighiales,Calophyllaceae,Caraipa,Caraipa punctulata,EXACT
+1401211,Vismia cayennensis (Jacq.) Pers.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Malpighiales,Hypericaceae,Vismia,Vismia cayennensis,EXACT
+1401216,Vismia macrophylla Kunth,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Malpighiales,Hypericaceae,Vismia,Vismia macrophylla,EXACT
+1401222,Vismia sessilifolia (Aubl.) Choisy,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Malpighiales,Hypericaceae,Vismia,Vismia sessilifolia,EXACT
+1401242,Dryopteris wallichiana (Spreng.) Hyl.,Eukaryota,Plantae,Tracheophyta,Polypodiopsida,Polypodiales,Dryopteridaceae,Dryopteris,Dryopteris wallichiana,EXACT
+1401701,Xylopia frutescens Aubl.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Magnoliales,Annonaceae,Xylopia,Xylopia frutescens,EXACT
+1401711,Xylopia nitida Dunal,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Magnoliales,Annonaceae,Xylopia,Xylopia nitida,EXACT
+1401718,Xylopia sericea A.St.-Hil.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Magnoliales,Annonaceae,Xylopia,Xylopia sericea,EXACT
+1401735,Phyllanthus urinaria L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Malpighiales,Phyllanthaceae,Phyllanthus,Phyllanthus urinaria,EXACT
+1401736,Pogonophora schomburgkiana Miers ex Benth.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Malpighiales,Peraceae,Pogonophora,Pogonophora schomburgkiana,EXACT
+1401737,Sagotia racemosa Baill.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Malpighiales,Euphorbiaceae,Sagotia,Sagotia racemosa,EXACT
+1401883,Bonafousia undulata (Vahl) A.DC.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Gentianales,Apocynaceae,Tabernaemontana,Tabernaemontana undulata,EXACT
+1402303,Guarea gomma Pulle,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Sapindales,Meliaceae,Guarea,Guarea gomma,EXACT
+1402356,Nymphoides indica (L.) Kuntze,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Asterales,Menyanthaceae,Nymphoides,Nymphoides indica,EXACT
+1402423,Anthurium hookeri Kunth,Eukaryota,Plantae,Tracheophyta,Liliopsida,Alismatales,Araceae,Anthurium,Anthurium hookeri,EXACT
+1402433,Anthurium jenmanii Engl.,Eukaryota,Plantae,Tracheophyta,Liliopsida,Alismatales,Araceae,Anthurium,Anthurium jenmanii,EXACT
+1402464,Anthurium scandens (Aubl.) Engl.,Eukaryota,Plantae,Tracheophyta,Liliopsida,Alismatales,Araceae,Anthurium,Anthurium scandens,EXACT
+1402576,Dracontium polyphyllum L.,Eukaryota,Plantae,Tracheophyta,Liliopsida,Alismatales,Araceae,Dracontium,Dracontium polyphyllum,EXACT
+1402811,Crotalaria retusa L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fabales,Fabaceae,Crotalaria,Crotalaria retusa,EXACT
+1402920,Peperomia magnoliifolia (Jacq.) A.Dietr.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Piperales,Piperaceae,Peperomia,Peperomia magnoliifolia,EXACT
+1402921,Peperomia obtusifolia (L.) A.Dietr.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Piperales,Piperaceae,Peperomia,Peperomia obtusifolia,EXACT
+1402924,Peperomia quadrangularis (J.V.Thomps.) A.Dietr.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Piperales,Piperaceae,Peperomia,Peperomia quadrangularis,EXACT
+1402925,Peperomia rotundifolia (L.) Kunth,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Piperales,Piperaceae,Peperomia,Peperomia rotundifolia,EXACT
+1402926,Peperomia serpens (Sw.) Loudon,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Piperales,Piperaceae,Peperomia,Peperomia serpens,EXACT
+1403272,Declieuxia fruticosa (Willd. ex Roem. & Schult.) Kuntze,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Gentianales,Rubiaceae,Declieuxia,Declieuxia fruticosa,EXACT
+1403479,Mauritia flexuosa L.f.,Eukaryota,Plantae,Tracheophyta,Liliopsida,Arecales,Arecaceae,Mauritia,Mauritia flexuosa,EXACT
+1403654,Urera baccifera (L.) Gaudich. ex Wedd.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Rosales,Urticaceae,Urera,Urera baccifera,EXACT
+1403826,Pereskia bleo (Kunth) DC.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Caryophyllales,Cactaceae,Leuenbergeria,Leuenbergeria bleo,EXACT
+1403967,Cereus hexagonus (L.) Mill.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Caryophyllales,Cactaceae,Cereus,Cereus hexagonus,EXACT
+1404002,Xylopia crinita R.E.Fr.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Magnoliales,Annonaceae,Xylopia,Xylopia crinita,EXACT
+1404481,Vanilla planifolia Jacks.,Eukaryota,Plantae,Tracheophyta,Liliopsida,Asparagales,Orchidaceae,Vanilla,Vanilla planifolia,EXACT
+1404745,Aciotis rubricaulis (Mart. ex DC.) Triana,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Myrtales,Melastomataceae,Aciotis,Aciotis rubricaulis,EXACT
+1404776,Guatteria amplifolia Triana & Planch.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Magnoliales,Annonaceae,Guatteria,Guatteria amplifolia,EXACT
+1404804,Luffa cylindrica (L.) M.Roem.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Cucurbitales,Cucurbitaceae,Luffa,Luffa cylindrica,HIGHERRANK
+1405061,Cryptostegia madagascariensis Bojer ex Decne.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Gentianales,Apocynaceae,Cryptostegia,Cryptostegia madagascariensis,EXACT
+1405088,Schefflera decaphylla (Seem.) Harms,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Apiales,Araliaceae,Didymopanax,Didymopanax decaphyllus,EXACT
+1405252,Aphelandra scabra (Vahl) Sm.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Lamiales,Acanthaceae,Aphelandra,Aphelandra scabra,EXACT
+1405641,Asystasia gangetica (L.) T.Anderson,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Lamiales,Acanthaceae,Asystasia,Asystasia gangetica,EXACT
+1405653,Piriqueta cistoides (L.) Griseb.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Malpighiales,Turneraceae,Piriqueta,Piriqueta cistoides,EXACT
+1405685,Acalypha wilkesiana Müll.Arg.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Malpighiales,Euphorbiaceae,Acalypha,Acalypha wilkesiana,EXACT
+1405686,Breynia disticha J.R.Forst. & G.Forst.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Malpighiales,Phyllanthaceae,Breynia,Breynia disticha,EXACT
+1405703,Crotalaria incana L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fabales,Fabaceae,Crotalaria,Crotalaria incana,EXACT
+1406426,Crotalaria pallida Aiton,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fabales,Fabaceae,Crotalaria,Crotalaria pallida,EXACT
+1406486,Kigelia africana (Lam.) Benth.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Lamiales,Bignoniaceae,Kigelia,Kigelia africana,EXACT
+1406756,Guatteria citriodora Ducke,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Magnoliales,Annonaceae,Guatteria,Guatteria citriodora,EXACT
+1406863,Acalypha indica L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Malpighiales,Euphorbiaceae,Acalypha,Acalypha indica,EXACT
+1407077,Guatteria punctata (Aubl.) R.A.Howard,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Magnoliales,Annonaceae,Guatteria,Guatteria punctata,EXACT
+1407379,Anthurium crystallinum Linden & André,Eukaryota,Plantae,Tracheophyta,Liliopsida,Alismatales,Araceae,Anthurium,Anthurium crystallinum,EXACT
+1407873,Cryptopus elatus (Thouars) Lindl.,Eukaryota,Plantae,Tracheophyta,Liliopsida,Asparagales,Orchidaceae,Cryptopus,Cryptopus elatus,EXACT
+1407874,Cryptostegia grandiflora R.Br.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Gentianales,Apocynaceae,Cryptostegia,Cryptostegia grandiflora,EXACT
+1408034,Eranthemum pulchellum Andrews,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Lamiales,Acanthaceae,Eranthemum,Eranthemum pulchellum,EXACT
+1408037,Alocasia cucullata (Lour.) G.Don,Eukaryota,Plantae,Tracheophyta,Liliopsida,Alismatales,Araceae,Alocasia,Alocasia cucullata,EXACT
+1408041,Alocasia longiloba Miq.,Eukaryota,Plantae,Tracheophyta,Liliopsida,Alismatales,Araceae,Alocasia,Alocasia longiloba,EXACT
+1408045,Alocasia macrorrhizos (L.) G.Don,Eukaryota,Plantae,Tracheophyta,Liliopsida,Alismatales,Araceae,Alocasia,Alocasia macrorrhizos,EXACT
+1408066,Faujasia salicifolia (Pers.) C.Jeffrey,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Asterales,Asteraceae,Faujasia,Faujasia salicifolia,EXACT
+1408071,Fernelia buxifolia Lam.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Gentianales,Rubiaceae,Fernelia,Fernelia buxifolia,EXACT
+1408092,Fragaria x ananassa Duchesne ex Rozier,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Rosales,Rosaceae,Fragaria,Fragaria ananassa,EXACT
+1408107,Geniostoma borbonicum (Lam.) Spreng.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Gentianales,Loganiaceae,Geniostoma,Geniostoma borbonicum,EXACT
+1408160,Hernandia mascarenensis (Meisn.) Kubitzki,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Laurales,Hernandiaceae,Hernandia,Hernandia mascarenensis,EXACT
+1408214,Hypericum lanceolatum Lam.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Malpighiales,Hypericaceae,Hypericum,Hypericum lanceolatum,EXACT
+1408227,Acacia auriculiformis A.Cunn. ex Benth.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fabales,Fabaceae,Acacia,Acacia auriculiformis,EXACT
+1408284,Leonitis nepetifolia (L.) R.Br.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Lamiales,Lamiaceae,Leonotis,Leonotis nepetifolia,FUZZY
+1408386,Mussaenda arcuata Poir.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Gentianales,Rubiaceae,Mussaenda,Mussaenda arcuata,EXACT
+1408401,Nephrolepis abrupta (Bory) Mett.,Eukaryota,Plantae,Tracheophyta,Polypodiopsida,Polypodiales,Nephrolepidaceae,Nephrolepis,Nephrolepis abrupta,EXACT
+1408421,Acacia heterophylla (Lam.) Willd.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fabales,Fabaceae,Acacia,Acacia heterophylla,EXACT
+1408451,Paederia foetida L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Gentianales,Rubiaceae,Paederia,Paederia foetida,EXACT
+1408468,Pelargonium x asperum Ehrh. ex Willd.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Geraniales,Geraniaceae,Pelargonium,Pelargonium asperum,EXACT
+1408490,Pereskia grandifolia Haw.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Caryophyllales,Cactaceae,Pereskia,Pereskia grandifolia,EXACT
+1408502,Antirhea borbonica J.F.Gmel.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Gentianales,Rubiaceae,Antirhea,Antirhea borbonica,EXACT
+1408507,Phyllanthus emblica L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Malpighiales,Phyllanthaceae,Phyllanthus,Phyllanthus emblica,EXACT
+1408508,Phyllanthus niruroides Müll.Arg.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Malpighiales,Phyllanthaceae,Phyllanthus,Phyllanthus niruroides,EXACT
+1408509,Phyllanthus phillyreifolius Poir.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Malpighiales,Phyllanthaceae,Phyllanthus,Phyllanthus phillyreifolius,EXACT
+1408557,Pongamia pinnata (L.) Pierre,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fabales,Fabaceae,Pongamia,Pongamia pinnata,EXACT
+1408594,Acacia podalyriifolia A.Cunn. ex G.Don,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fabales,Fabaceae,Acacia,Acacia podalyriifolia,EXACT
+1408657,Schefflera actinophylla (F.Muell.) Harms,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Apiales,Araliaceae,Heptapleurum,Heptapleurum actinophyllum,EXACT
+1408688,Acalypha hispida Burm.f.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Malpighiales,Euphorbiaceae,Acalypha,Acalypha hispida,EXACT
+1408718,Acalypha integrifolia Willd.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Malpighiales,Euphorbiaceae,Acalypha,Acalypha integrifolia,EXACT
+1408727,Stemodia verticillata (Mill.) Hassl.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Lamiales,Plantaginaceae,Stemodia,Stemodia verticillata,EXACT
+1408734,Stoebe passerinoides (Lam.) Willd.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Asterales,Asteraceae,Seriphium,Seriphium passerinoides,EXACT
+1408738,Strongylodon macrobotrys A.Gray,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fabales,Fabaceae,Strongylodon,Strongylodon macrobotrys,EXACT
+1408774,Tradescantia pallida (Rose) D.R.Hunt,Eukaryota,Plantae,Tracheophyta,Liliopsida,Commelinales,Commelinaceae,Tradescantia,Tradescantia pallida,EXACT
+1408788,Trimezia martinicensis (Jacq.) Herb.,Eukaryota,Plantae,Tracheophyta,Liliopsida,Asparagales,Iridaceae,Trimezia,Trimezia martinicensis,EXACT
+1408810,Vangueria madagascariensis J.F.Gmel.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Gentianales,Rubiaceae,Vangueria,Vangueria madagascariensis,EXACT
+1408812,Vepris lanceolata (Lam.) G.Don,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Sapindales,Rutaceae,Vepris,Vepris lanceolata,EXACT
+1408845,Zaleya pentandra (L.) C.Jeffrey,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Caryophyllales,Aizoaceae,Zaleya,Zaleya pentandra,EXACT
+1408869,Cereus repandus (L.) Mill.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Caryophyllales,Cactaceae,Cereus,Cereus repandus,EXACT
+1408874,Bismarckia nobilis Hildebr. & H.Wendl.,Eukaryota,Plantae,Tracheophyta,Liliopsida,Arecales,Arecaceae,Bismarckia,Bismarckia nobilis,EXACT
+1408953,Acacia nilotica (L.) Delile,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fabales,Fabaceae,Vachellia,Vachellia nilotica,EXACT
+1408961,Schefflera arboricola (Hayata) Merr.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Apiales,Araliaceae,Heptapleurum,Heptapleurum arboricola,EXACT
+1408979,Fragaria chiloensis (L.) Mill.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Rosales,Rosaceae,Fragaria,Fragaria chiloensis,EXACT
+1409185,Aphelandra squarrosa Nees,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Lamiales,Acanthaceae,Aphelandra,Aphelandra squarrosa,EXACT
+1409191,Gynura aurantiaca (Blume) Sch.Bip. ex DC.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Asterales,Asteraceae,Gynura,Gynura aurantiaca,EXACT
+1409195,Pereskia aculeata Mill.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Caryophyllales,Cactaceae,Pereskia,Pereskia aculeata,EXACT
+1409214,Peperomia argyreia (Miq.) E.Morren,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Piperales,Piperaceae,Peperomia,Peperomia argyreia,EXACT
+1409215,Peperomia caperata Yunck.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Piperales,Piperaceae,Peperomia,Peperomia caperata,EXACT
+1409216,Peperomia obtusifolia (L.) A. Dietr.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Piperales,Piperaceae,Peperomia,Peperomia obtusifolia,EXACT
+1409238,Anthurium andraeanum Linden ex André,Eukaryota,Plantae,Tracheophyta,Liliopsida,Alismatales,Araceae,Anthurium,Anthurium andraeanum,EXACT
+1409239,Anthurium scherzerianum Schott,Eukaryota,Plantae,Tracheophyta,Liliopsida,Alismatales,Araceae,Anthurium,Anthurium scherzerianum,EXACT
+1409283,Zamia furfuracea L.f.,Eukaryota,Plantae,Tracheophyta,Cycadopsida,Cycadales,Zamiaceae,Zamia,Zamia furfuracea,EXACT
+1409292,Dendrobium nobile Lindl.,Eukaryota,Plantae,Tracheophyta,Liliopsida,Asparagales,Orchidaceae,Dendrobium,Dendrobium nobile,EXACT
+1409295,Nandina domestica Thunb.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Ranunculales,Berberidaceae,Nandina,Nandina domestica,EXACT
+1409296,Nymphaea nouchali Burm.f.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Nymphaeales,Nymphaeaceae,Nymphaea,Nymphaea nouchali,EXACT
+1409299,Falcataria moluccana (Miq.) Barneby & J.W.Grimes,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fabales,Fabaceae,Falcataria,Falcataria falcata,EXACT
+1409328,Acacia tortuosa (L.) Willd.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fabales,Fabaceae,Vachellia,Vachellia tortuosa,EXACT
+1409407,Bourreria succulenta Jacq.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Boraginales,Ehretiaceae,Bourreria,Bourreria succulenta,EXACT
+1409521,Crotalaria brevidens Benth.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fabales,Fabaceae,Crotalaria,Crotalaria brevidens,EXACT
+1409525,Crotalaria pumila Ortega,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fabales,Fabaceae,Crotalaria,Crotalaria pumila,EXACT
+1409550,Dendrobium chrysotoxum Lindl.,Eukaryota,Plantae,Tracheophyta,Liliopsida,Asparagales,Orchidaceae,Dendrobium,Dendrobium chrysotoxum,EXACT
+1409551,Dendrobium crumenatum Sw.,Eukaryota,Plantae,Tracheophyta,Liliopsida,Asparagales,Orchidaceae,Dendrobium,Dendrobium crumenatum,EXACT
+1409552,Dendrobium moschatum (Buch.-Ham.) Sw.,Eukaryota,Plantae,Tracheophyta,Liliopsida,Asparagales,Orchidaceae,Dendrobium,Dendrobium moschatum,EXACT
+1409586,Entada gigas (L.) Fawc. & Rendle,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fabales,Fabaceae,Entada,Entada gigas,EXACT
+1409642,Fittonia albivenis (Lindl. ex Veitch) R.K. Brummitt,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Lamiales,Acanthaceae,Fittonia,Fittonia albivenis,EXACT
+1409705,Illicium verum Hook.f.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Austrobaileyales,Schisandraceae,Illicium,Illicium verum,EXACT
+1409746,Lactuca floridana (L.) Gaertn.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Asterales,Asteraceae,Lactuca,Lactuca floridana,EXACT
+1409824,Mussaenda pubescens Dryand.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Gentianales,Rubiaceae,Mussaenda,Mussaenda pubescens,EXACT
+1409834,Neolamarckia cadamba (Roxb.) Bosser,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Gentianales,Rubiaceae,Neolamarckia,Neolamarckia cadamba,EXACT
+1409839,Nymphaea ampla (Salisb.) DC.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Nymphaeales,Nymphaeaceae,Nymphaea,Nymphaea ampla,EXACT
+1409918,Phyllanthus epiphyllanthus L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Malpighiales,Phyllanthaceae,Phyllanthus,Phyllanthus epiphyllanthus,EXACT
+1409919,Phyllanthus mimosoides Sw.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Malpighiales,Phyllanthaceae,Phyllanthus,Phyllanthus mimosoides,EXACT
+1409932,Pilosocereus royeni (L.) Byles & G. Rowley,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Caryophyllales,Cactaceae,Pilosocereus,Pilosocereus polygonus,FUZZY
+1410024,Selenicereus anthonyanus (Alexander) D.Hunt,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Caryophyllales,Cactaceae,Selenicereus,Selenicereus anthonyanus,EXACT
+1410025,Selenicereus grandiflorus (L.) Britton & Rose,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Caryophyllales,Cactaceae,Selenicereus,Selenicereus grandiflorus,EXACT
+1410147,Zamia pumila L.,Eukaryota,Plantae,Tracheophyta,Cycadopsida,Cycadales,Zamiaceae,Zamia,Zamia pumila,EXACT
+1410168,Acalypha aristata Kunth,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Malpighiales,Euphorbiaceae,Acalypha,Acalypha alopecuroidea,EXACT
+1411423,Chamerion latifolium (L.) Holub,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Myrtales,Onagraceae,Chamaenerion,Chamaenerion latifolium,EXACT
+1411462,Cirsium discolor (Muhl. ex Willd.) Spreng.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Asterales,Asteraceae,Cirsium,Cirsium discolor,EXACT
+1411466,Cirsium foliosum (Hook.) DC.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Asterales,Asteraceae,Cirsium,Cirsium foliosum,EXACT
+1411469,Cirsium muticum Michx.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Asterales,Asteraceae,Cirsium,Cirsium muticum,EXACT
+1411472,Cirsium undulatum (Nutt.) Spreng.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Asterales,Asteraceae,Cirsium,Cirsium undulatum,EXACT
+1411520,Comptonia peregrina (L.) J.M. Coult.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fagales,Myricaceae,Comptonia,Comptonia peregrina,EXACT
+1411524,Conoclinium coelestinum (L.) DC.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Asterales,Asteraceae,Conoclinium,Conoclinium coelestinum,EXACT
+1411687,Dalea purpurea Vent.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fabales,Fabaceae,Dalea,Dalea purpurea,EXACT
+1411700,Daucus pusillus Michx.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Apiales,Apiaceae,Daucus,Daucus pusillus,EXACT
+1411760,Diervilla lonicera Mill.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Dipsacales,Caprifoliaceae,Diervilla,Diervilla lonicera,EXACT
+1411827,Dryopteris carthusiana (Vill.) H.P. Fuchs,Eukaryota,Plantae,Tracheophyta,Polypodiopsida,Polypodiales,Dryopteridaceae,Dryopteris,Dryopteris carthusiana,EXACT
+1411829,Dryopteris cristata (L.) A. Gray,Eukaryota,Plantae,Tracheophyta,Polypodiopsida,Polypodiales,Dryopteridaceae,Dryopteris,Dryopteris cristata,EXACT
+1411832,Dryopteris intermedia (Muhl. ex Willd.) A. Gray,Eukaryota,Plantae,Tracheophyta,Polypodiopsida,Polypodiales,Dryopteridaceae,Dryopteris,Dryopteris intermedia,EXACT
+1411833,Dryopteris marginalis (L.) A. Gray,Eukaryota,Plantae,Tracheophyta,Polypodiopsida,Polypodiales,Dryopteridaceae,Dryopteris,Dryopteris marginalis,EXACT
+1411834,Duchesnea indica (Andrews) Teschem.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Rosales,Rosaceae,Potentilla,Potentilla indica,EXACT
+1411925,Epipactis gigantea Douglas ex Hook.,Eukaryota,Plantae,Tracheophyta,Liliopsida,Asparagales,Orchidaceae,Epipactis,Epipactis gigantea,EXACT
+1412311,Hypericum kalmianum L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Malpighiales,Hypericaceae,Hypericum,Hypericum kalmianum,EXACT
+1412313,Hypericum prolificum L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Malpighiales,Hypericaceae,Hypericum,Hypericum prolificum,EXACT
+1412314,Hypericum punctatum Lam.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Malpighiales,Hypericaceae,Hypericum,Hypericum punctatum,EXACT
+1412337,Anemone canadensis L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Ranunculales,Ranunculaceae,Anemonastrum,Anemonastrum canadense,EXACT
+1412344,Iva frutescens L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Asterales,Asteraceae,Iva,Iva frutescens,EXACT
+1412368,Anemone multifida Poir.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Ranunculales,Ranunculaceae,Anemone,Anemone multifida,EXACT
+1412410,Anemone virginiana L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Ranunculales,Ranunculaceae,Anemone,Anemone virginiana,EXACT
+1412412,Lactuca biennis (Moench) Fernald,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Asterales,Asteraceae,Lactuca,Lactuca biennis,EXACT
+1412413,Lactuca canadensis L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Asterales,Asteraceae,Lactuca,Lactuca canadensis,EXACT
+1412418,Lamium maculatum L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Lamiales,Lamiaceae,Lamium,Lamium maculatum,EXACT
+1412444,Leersia virginica Willd.,Eukaryota,Plantae,Tracheophyta,Liliopsida,Poales,Poaceae,Leersia,Leersia virginica,EXACT
+1412445,Angelica lucida L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Apiales,Apiaceae,Angelica,Angelica lucida,EXACT
+1412595,Lupinus argenteus Pursh,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fabales,Fabaceae,Lupinus,Lupinus argenteus,EXACT
+1412596,Lupinus bicolor Lindl.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fabales,Fabaceae,Lupinus,Lupinus bicolor,EXACT
+1412659,Maianthemum canadense Desf.,Eukaryota,Plantae,Tracheophyta,Liliopsida,Asparagales,Asparagaceae,Maianthemum,Maianthemum canadense,EXACT
+1412661,Maianthemum racemosum (L.) Link,Eukaryota,Plantae,Tracheophyta,Liliopsida,Asparagales,Asparagaceae,Maianthemum,Maianthemum racemosum,EXACT
+1412662,Maianthemum stellatum (L.) Link,Eukaryota,Plantae,Tracheophyta,Liliopsida,Asparagales,Asparagaceae,Maianthemum,Maianthemum stellatum,EXACT
+1412663,Maianthemum trifolium (L.) Sloboda,Eukaryota,Plantae,Tracheophyta,Liliopsida,Asparagales,Asparagaceae,Maianthemum,Maianthemum trifolium,EXACT
+1412697,Mertensia maritima (L.) Gray,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Boraginales,Boraginaceae,Mertensia,Mertensia maritima,EXACT
+1412698,Mertensia paniculata (Aiton) G. Don,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Boraginales,Boraginaceae,Mertensia,Mertensia paniculata,EXACT
+1412699,Mertensia virginica (L.) Pers. ex Link,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Boraginales,Boraginaceae,Mertensia,Mertensia virginica,EXACT
+1412740,Mitella diphylla L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Saxifragales,Saxifragaceae,Mitella,Mitella diphylla,EXACT
+1412745,Moehringia lateriflora (L.) Fenzl,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Caryophyllales,Caryophyllaceae,Moehringia,Moehringia lateriflora,EXACT
+1412831,Nymphaea mexicana Zucc.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Nymphaeales,Nymphaeaceae,Nymphaea,Nymphaea mexicana,EXACT
+1412833,Nymphaea odorata Aiton,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Nymphaeales,Nymphaeaceae,Nymphaea,Nymphaea odorata,EXACT
+1412834,Nymphaea tetragona Georgi,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Nymphaeales,Nymphaeaceae,Nymphaea,Nymphaea tetragona,EXACT
+1412888,Osmunda cinnamomea L.,Eukaryota,Plantae,Tracheophyta,Polypodiopsida,Osmundales,Osmundaceae,Osmundastrum,Osmundastrum cinnamomeum,EXACT
+1412889,Osmunda claytoniana L.,Eukaryota,Plantae,Tracheophyta,Polypodiopsida,Osmundales,Osmundaceae,Claytosmunda,Claytosmunda claytoniana,EXACT
+1412946,Papaver nudicaule L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Ranunculales,Papaveraceae,Papaver,Papaver nudicaule,EXACT
+1412992,Aralia hispida Vent.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Apiales,Araliaceae,Aralia,Aralia hispida,EXACT
+1413002,Aralia nudicaulis L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Apiales,Araliaceae,Aralia,Aralia nudicaulis,EXACT
+1413013,Aralia racemosa L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Apiales,Araliaceae,Aralia,Aralia racemosa,EXACT
+1413391,Pyracantha coccinea M. Roem.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Rosales,Rosaceae,Pyracantha,Pyracantha coccinea,EXACT
+1413751,Sedum divergens S. Watson,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Saxifragales,Crassulaceae,Sedum,Sedum divergens,EXACT
+1413752,Sedum lanceolatum Torr.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Saxifragales,Crassulaceae,Sedum,Sedum lanceolatum,EXACT
+1413753,Sedum oreganum Nutt.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Saxifragales,Crassulaceae,Sedum,Sedum oreganum,EXACT
+1413755,Sedum spathulifolium Hook.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Saxifragales,Crassulaceae,Sedum,Sedum spathulifolium,EXACT
+1413757,Sedum ternatum Michx.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Saxifragales,Crassulaceae,Sedum,Sedum ternatum,EXACT
+1413832,Smilax herbacea L.,Eukaryota,Plantae,Tracheophyta,Liliopsida,Liliales,Smilacaceae,Smilax,Smilax herbacea,EXACT
+1413835,Smilax tamnoides L.,Eukaryota,Plantae,Tracheophyta,Liliopsida,Liliales,Smilacaceae,Smilax,Smilax tamnoides,EXACT
+1414057,Tradescantia occidentalis (Britton) Smyth,Eukaryota,Plantae,Tracheophyta,Liliopsida,Commelinales,Commelinaceae,Tradescantia,Tradescantia occidentalis,EXACT
+1414058,Tradescantia ohiensis Raf.,Eukaryota,Plantae,Tracheophyta,Liliopsida,Commelinales,Commelinaceae,Tradescantia,Tradescantia ohiensis,EXACT
+1414272,Balsamorhiza sagittata (Pursh) Nutt.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Asterales,Asteraceae,Wyethia,Wyethia sagittata,EXACT
+1414275,Barbarea orthoceras Ledeb.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Brassicales,Brassicaceae,Barbarea,Barbarea orthoceras,EXACT
+1414276,Barbarea vulgaris W.T. Aiton,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Brassicales,Brassicaceae,Barbarea,Barbarea vulgaris,EXACT
+1414397,Calochortus macrocarpus Douglas,Eukaryota,Plantae,Tracheophyta,Liliopsida,Liliales,Liliaceae,Calochortus,Calochortus macrocarpus,EXACT
+1414746,Entada phaseoloides (L.) Merr.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fabales,Fabaceae,Entada,Entada phaseoloides,EXACT
+1414808,Cerbera manghas L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Gentianales,Apocynaceae,Cerbera,Cerbera manghas,EXACT
+1414903,Hernandia cordigera Vieill.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Laurales,Hernandiaceae,Hernandia,Hernandia cordigera,EXACT
+1414924,Acacia simplex (Sparman) Pedley,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fabales,Fabaceae,Acacia,Acacia simplex,EXACT
+1415584,Dubouzetia confusa Guillaumin & Virot,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Oxalidales,Elaeocarpaceae,Dubouzetia,Dubouzetia confusa,EXACT
+1415593,Dubouzetia campanulata Pancher ex Brongn. & Gris,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Oxalidales,Elaeocarpaceae,Dubouzetia,Dubouzetia campanulata,EXACT
+1415911,Acacia spirorbis Labill.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fabales,Fabaceae,Acacia,Acacia spirorbis,EXACT
+1416420,Atractocarpus platyxylon (Vieill. ex Pancher & Sebert) Guillaumin,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Gentianales,Rubiaceae,Atractocarpus,Atractocarpus platixylon,FUZZY
+1416509,Nepenthes vieillardii Hook. f.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Caryophyllales,Nepenthaceae,Nepenthes,Nepenthes vieillardii,EXACT
+1417117,Dendrobium closterium Rchb.f.,Eukaryota,Plantae,Tracheophyta,Liliopsida,Asparagales,Orchidaceae,Dendrobium,Dendrobium closterium,EXACT
+1417506,Dracophyllum verticillatum Labill.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Ericales,Ericaceae,Dracophyllum,Dracophyllum verticillatum,EXACT
+1417546,Schefflera spp.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Apiales,Araliaceae,Schefflera,Schefflera spp.,HIGHERRANK
+1417900,Tagetes lucida Cav.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Asterales,Asteraceae,Tagetes,Tagetes lucida,EXACT
+1417916,"Anisocampium niponicum (Mett.) Y.C.Liu, W.L. Chiou & M. Kato",Eukaryota,Plantae,Tracheophyta,Polypodiopsida,Polypodiales,Athyriaceae,Anisocampium,Anisocampium niponicum,EXACT
+1418033,Mertensia ciliata (James ex Torr.) G. Don,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Boraginales,Boraginaceae,Mertensia,Mertensia ciliata,EXACT
+1418061,Lithops fulviceps N.E.Br.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Caryophyllales,Aizoaceae,Lithops,Lithops fulviceps,EXACT
+1418084,Lithops karasmontana N.E.Br.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Caryophyllales,Aizoaceae,Lithops,Lithops karasmontana,EXACT
+1418102,Lithops marmorata N.E.Br.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Caryophyllales,Aizoaceae,Lithops,Lithops marmorata,EXACT
+1418140,Lithops pseudotruncatella N.E.Br.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Caryophyllales,Aizoaceae,Lithops,Lithops pseudotruncatella,EXACT
+1418146,Fittonia albivenis (Lindl. ex Veitch) Brummitt,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Lamiales,Acanthaceae,Fittonia,Fittonia albivenis,EXACT
+1418191,Lithops spp.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Caryophyllales,Aizoaceae,Lithops,Lithops spp.,HIGHERRANK
+1418192,Cereus hildmannianus K.Schum.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Caryophyllales,Cactaceae,Cereus,Cereus hildmannianus,EXACT
+1418295,Neobuxbaumia polylopha (DC.) Backeb.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Caryophyllales,Cactaceae,Cephalocereus,Cephalocereus polylophus,EXACT
+1418345,Calycanthus occidentalis Hook. & Arn.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Laurales,Calycanthaceae,Calycanthus,Calycanthus occidentalis,EXACT
+1418475,Tradescantia subaspera Ker Gawl.,Eukaryota,Plantae,Tracheophyta,Liliopsida,Commelinales,Commelinaceae,Tradescantia,Tradescantia subaspera,EXACT
+1418545,Sedum kamtschaticum Fisch.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Saxifragales,Crassulaceae,Phedimus,Phedimus kamtschaticus,EXACT
+1418546,Sedum lineare Thunb.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Saxifragales,Crassulaceae,Sedum,Sedum lineare,EXACT
+1418547,Sedum morganianum E.Walther,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Saxifragales,Crassulaceae,Sedum,Sedum morganianum,EXACT
+1418563,Cucurbita foetidissima Kunth,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Cucurbitales,Cucurbitaceae,Cucurbita,Cucurbita foetidissima,EXACT
+1418576,Eucryphia cordifolia Cav.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Oxalidales,Cunoniaceae,Eucryphia,Eucryphia cordifolia,EXACT
+1418653,Dryopteris cycadina (Franch. & Sav.) C. Chr.,Eukaryota,Plantae,Tracheophyta,Polypodiopsida,Polypodiales,Dryopteridaceae,Dryopteris,Dryopteris cycadina,EXACT
+1418655,Dryopteris erythrosora (D.C. Eaton) Kuntze,Eukaryota,Plantae,Tracheophyta,Polypodiopsida,Polypodiales,Dryopteridaceae,Dryopteris,Dryopteris erythrosora,EXACT
+1418659,Dryopteris sieboldii (T. Moore) Kuntze,Eukaryota,Plantae,Tracheophyta,Polypodiopsida,Polypodiales,Dryopteridaceae,Dryopteris,Dryopteris sieboldii,EXACT
+1418665,Rumohra adiantiformis (G. Forst.) Ching,Eukaryota,Plantae,Tracheophyta,Polypodiopsida,Polypodiales,Dryopteridaceae,Rumohra,Rumohra adiantiformis,EXACT
+1418732,Oxydendrum arboreum (L.) DC.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Ericales,Ericaceae,Oxydendrum,Oxydendrum arboreum,EXACT
+1418984,Lupinus albifrons Benth.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fabales,Fabaceae,Lupinus,Lupinus albifrons,EXACT
+1419077,Lycoris radiata (L'Hér.) Herb.,Eukaryota,Plantae,Tracheophyta,Liliopsida,Asparagales,Amaryllidaceae,Lycoris,Lycoris radiata,EXACT
+1419086,Garrya elliptica Douglas ex Lindl.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Garryales,Garryaceae,Garrya,Garrya elliptica,EXACT
+1419091,Lycoris squamigera Maxim.,Eukaryota,Plantae,Tracheophyta,Liliopsida,Asparagales,Amaryllidaceae,Lycoris,Lycoris squamigera,EXACT
+1419112,Pelargonium crispum (P.J. Bergius) L'Hér.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Geraniales,Geraniaceae,Pelargonium,Pelargonium crispum,EXACT
+1419115,Pelargonium x hortorum L.H. Bailey,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Geraniales,Geraniaceae,Pelargonium,Pelargonium hortorum,EXACT
+1419173,Loropetalum chinense (R. Br.) Oliv.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Saxifragales,Hamamelidaceae,Loropetalum,Loropetalum chinense,EXACT
+1419197,Hypericum frondosum Michx.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Malpighiales,Hypericaceae,Hypericum,Hypericum frondosum,EXACT
+1419334,Liriope muscari (Decne.) L.H.Bailey,Eukaryota,Plantae,Tracheophyta,Liliopsida,Asparagales,Asparagaceae,Liriope,Liriope muscari,EXACT
+1419352,Limnanthes douglasii R. Br.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Brassicales,Limnanthaceae,Limnanthes,Limnanthes douglasii,EXACT
+1419595,Nothofagus alpina (Poepp. & Endl.) Oerst.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fagales,Nothofagaceae,Nothofagus,Nothofagus alpina,EXACT
+1419598,Nothofagus pumilio (Poepp. & Endl.) Krasser,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fagales,Nothofagaceae,Nothofagus,Nothofagus pumilio,EXACT
+1419612,Abeliophyllum distichum Nakai,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Lamiales,Oleaceae,Abeliophyllum,Abeliophyllum distichum,EXACT
+1419713,Dendrobium aphyllum (Roxb.) C.E.C.Fisch.,Eukaryota,Plantae,Tracheophyta,Liliopsida,Asparagales,Orchidaceae,Dendrobium,Dendrobium aphyllum,EXACT
+1419720,Dendrobium spp.,Eukaryota,Plantae,Tracheophyta,Liliopsida,Asparagales,Orchidaceae,Dendrobium,Dendrobium spp.,HIGHERRANK
+1419807,Vanilla planifolia Jacks. ex Andrews,Eukaryota,Plantae,Tracheophyta,Liliopsida,Asparagales,Orchidaceae,Vanilla,Vanilla planifolia,EXACT
+1419864,Heteromorpha arborescens (Spreng.) Cham. & Schltdl.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Apiales,Apiaceae,Heteromorpha,Heteromorpha arborescens,EXACT
+1419874,Lapageria rosea Ruiz & Pav.,Eukaryota,Plantae,Tracheophyta,Liliopsida,Liliales,Philesiaceae,Lapageria,Lapageria rosea,EXACT
+1419923,Peperomia argyreia (Hook.f.) E.Morren,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Piperales,Piperaceae,Peperomia,Peperomia argyreia,EXACT
+1419924,Peperomia dolabriformis Kunth,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Piperales,Piperaceae,Peperomia,Peperomia dolabriformis,EXACT
+1419942,Hebe franciscana (Eastw.) Souster,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Lamiales,Plantaginaceae,Veronica,Veronica franciscana,EXACT
+1419949,Maurandya barclayana Lindl.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Lamiales,Plantaginaceae,Maurandya,Maurandya barclayana,EXACT
+1420092,Sasa palmata (Burb.) E.G.Camus,Eukaryota,Plantae,Tracheophyta,Liliopsida,Poales,Poaceae,Sasa,Sasa palmata,EXACT
+1420288,Anemone patens L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Ranunculales,Ranunculaceae,Pulsatilla,Pulsatilla patens,EXACT
+1420364,Fragaria virginiana Mill.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Rosales,Rosaceae,Fragaria,Fragaria virginiana,EXACT
+1420365,Fragaria x ananassa (Duchesne ex Weston) Duchesne ex Rozier,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Rosales,Rosaceae,Fragaria,Fragaria ananassa,EXACT
+1420496,Mussaenda philippica A.Rich.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Gentianales,Rubiaceae,Mussaenda,Mussaenda philippica,EXACT
+1420544,Limonia acidissima Groff,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Sapindales,Rutaceae,Murraya,Murraya lucida,EXACT
+1420653,Illicium floridanum J. Ellis,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Austrobaileyales,Schisandraceae,Illicium,Illicium floridanum,EXACT
+1420700,Browallia speciosa Hook.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Solanales,Solanaceae,Browallia,Browallia speciosa,EXACT
+1420767,Alocasia cuprea K.Koch,Eukaryota,Plantae,Tracheophyta,Liliopsida,Alismatales,Araceae,Alocasia,Alocasia cuprea,EXACT
+1420781,Alocasia micholitziana Sander,Eukaryota,Plantae,Tracheophyta,Liliopsida,Alismatales,Araceae,Alocasia,Alocasia micholitziana,EXACT
+1420787,Alocasia odora (Lindl.) K.Koch,Eukaryota,Plantae,Tracheophyta,Liliopsida,Alismatales,Araceae,Alocasia,Alocasia odora,EXACT
+1420792,Daphne odora Thunb.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Malvales,Thymelaeaceae,Daphne,Daphne odora,EXACT
+1420795,Alocasia sanderiana W.Bull,Eukaryota,Plantae,Tracheophyta,Liliopsida,Alismatales,Araceae,Alocasia,Alocasia sanderiana,EXACT
+1420796,Daphne tangutica Maxim.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Malvales,Thymelaeaceae,Daphne,Daphne tangutica,EXACT
+1420863,Kniphofia uvaria (L.) Oken,Eukaryota,Plantae,Tracheophyta,Liliopsida,Asparagales,Asphodelaceae,Kniphofia,Kniphofia uvaria,EXACT
+1420896,Zamia furfuracea L.f. ex Aiton,Eukaryota,Plantae,Tracheophyta,Cycadopsida,Cycadales,Zamiaceae,Zamia,Zamia furfuracea,EXACT
+1420929,Guaiacum sanctum L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Zygophyllales,Zygophyllaceae,Guaiacum,Guaiacum sanctum,EXACT
+1420931,Nepenthes spp.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Caryophyllales,Nepenthaceae,Nepenthes,Nepenthes spp.,HIGHERRANK
+1421001,Pelargonium spp.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Geraniales,Geraniaceae,Pelargonium,Pelargonium spp.,HIGHERRANK
+1421011,Pancratium maritimum L. L.,Eukaryota,Plantae,Tracheophyta,Liliopsida,Asparagales,Amaryllidaceae,Pancratium,Pancratium maritimum,EXACT
+1421021,Sedum palmeri S. Watson,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Saxifragales,Crassulaceae,Sedum,Sedum palmeri,EXACT
+1421026,Aphelandra sinclairiana Nees,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Lamiales,Acanthaceae,Aphelandra,Aphelandra sinclairiana,EXACT
+1421107,Alocasia macrorrhizos (L.) G. Don,Eukaryota,Plantae,Tracheophyta,Liliopsida,Alismatales,Araceae,Alocasia,Alocasia macrorrhizos,EXACT
+1421386,Acacia confusa Merr.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fabales,Fabaceae,Acacia,Acacia confusa,EXACT
+1421523,Acacia koaia Hillebr.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fabales,Fabaceae,Acacia,Acacia koa,EXACT
+1421628,Nephrolepis falcata (Cav.) C. Chr.,Eukaryota,Plantae,Tracheophyta,Polypodiopsida,Polypodiales,Nephrolepidaceae,Nephrolepis,Nephrolepis falcata,EXACT
+1422105,Tradescantia zebrina hort. ex Bosse,Eukaryota,Plantae,Tracheophyta,Liliopsida,Commelinales,Commelinaceae,Tradescantia,Tradescantia zebrina,EXACT
+1422636,Calodendrum capense (L.f.) Thunb.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Sapindales,Rutaceae,Calodendrum,Calodendrum capense,EXACT
+1422712,Pelargonium grandiflorum Willd.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Geraniales,Geraniaceae,Pelargonium,Pelargonium grandiflorum,EXACT
+1422721,Hypericum revolutum Vahl,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Malpighiales,Hypericaceae,Hypericum,Hypericum revolutum,EXACT
+1423286,Schkuhria pinnata (Lam.) Kuntze ex Thell.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Asterales,Asteraceae,Schkuhria,Schkuhria pinnata,EXACT
+1423469,Maytenus boaria Molina,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Celastrales,Celastraceae,Maytenus,Maytenus boaria,EXACT
+1423633,Melampodium perfoliatum (Cav.) Kunth,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Asterales,Asteraceae,Melampodium,Melampodium perfoliatum,EXACT
+1423932,Hernandia nymphaeifolia (J.Presl) Kubitzki,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Laurales,Hernandiaceae,Hernandia,Hernandia nymphaeifolia,EXACT
+1424003,Mazus pumilus (Burm.f.) Steenis,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Lamiales,Mazaceae,Mazus,Mazus pumilus,EXACT
+1424005,Melampodium divaricatum (Rich.) DC.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Asterales,Asteraceae,Melampodium,Melampodium divaricatum,EXACT
+1424377,Breynia vitis-idaea (Burm.f.) C.E.C.Fisch.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Malpighiales,Phyllanthaceae,Breynia,Breynia vitis-idaea,EXACT
+1425433,Prosopis farcta (Banks & Sol.) J.F.Macbr.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fabales,Fabaceae,Prosopis,Prosopis farcta,EXACT
+1425899,Acacia farnesiana Willd.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fabales,Fabaceae,Vachellia,Vachellia farnesiana,EXACT
+1427043,Freycinetia cumingiana Gaudich.,Eukaryota,Plantae,Tracheophyta,Liliopsida,Pandanales,Pandanaceae,Freycinetia,Freycinetia cumingiana,EXACT
+1427659,Crotalaria laburnifolia L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fabales,Fabaceae,Crotalaria,Crotalaria laburnifolia,EXACT
+1427821,Dalbergia sissoo DC.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fabales,Fabaceae,Dalbergia,Dalbergia sissoo,EXACT
+1428059,Dischidia nummularia R.Br.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Gentianales,Apocynaceae,Dischidia,Dischidia nummularia,EXACT
+1430280,Schefflera heptaphylla (L.) Frodin,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Apiales,Araliaceae,Heptapleurum,Heptapleurum heptaphyllum,EXACT
+1430287,Schinopsis balansae Engl.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Sapindales,Anacardiaceae,Schinopsis,Schinopsis balansae,EXACT
+1430515,Smilax china L.,Eukaryota,Plantae,Tracheophyta,Liliopsida,Liliales,Smilacaceae,Smilax,Smilax china,EXACT
+1431222,Barringtonia acutangula (L.) Gaertn.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Ericales,Lecythidaceae,Barringtonia,Barringtonia acutangula,EXACT
+1431925,Maerua triphylla A. Rich.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Brassicales,Capparaceae,Maerua,Maerua triphylla,EXACT
+1432545,Asystasia mysorensis (Roth) T.Anderson,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Lamiales,Acanthaceae,Asystasia,Asystasia mysorensis,EXACT
+1432783,Lactuca virosa Habl.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Asterales,Asteraceae,Lactuca,Lactuca saligna,EXACT
+1432786,Calendula arvensis M.Bieb.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Asterales,Asteraceae,Calendula,Calendula arvensis,EXACT
+1432824,Herbertia lahue (Molina) Goldblatt,Eukaryota,Plantae,Tracheophyta,Liliopsida,Asparagales,Iridaceae,Herbertia,Herbertia lahue,EXACT
+1433158,Hypericum hypericoides (L.) Crantz,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Malpighiales,Hypericaceae,Hypericum,Hypericum hypericoides,EXACT
+1433176,Hypericum tetrapetalum Lam.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Malpighiales,Hypericaceae,Hypericum,Hypericum tetrapetalum,EXACT
+1433496,Keckiella cordifolia (Benth.) Straw,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Lamiales,Plantaginaceae,Keckiella,Keckiella cordifolia,EXACT
+1434011,Liriope muscari (Decne.) L.H. Bailey,Eukaryota,Plantae,Tracheophyta,Liliopsida,Asparagales,Asparagaceae,Liriope,Liriope muscari,EXACT
+1434232,Lupinus chamissonis Eschsch.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fabales,Fabaceae,Lupinus,Lupinus chamissonis,EXACT
+1434249,Lupinus diffusus Nutt.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fabales,Fabaceae,Lupinus,Lupinus diffusus,EXACT
+1434258,Lupinus formosus Greene,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fabales,Fabaceae,Lupinus,Lupinus formosus,EXACT
+1434267,Lupinus hirsutissimus Benth.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fabales,Fabaceae,Lupinus,Lupinus hirsutissimus,EXACT
+1434320,Lupinus subcarnosus Hook.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fabales,Fabaceae,Lupinus,Lupinus subcarnosus,EXACT
+1434326,Lupinus texensis Hook.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fabales,Fabaceae,Lupinus,Lupinus texensis,EXACT
+1434383,Lyonothamnus floribundus A. Gray,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Rosales,Rosaceae,Lyonothamnus,Lyonothamnus floribundus,EXACT
+1434584,Mazus pumilus (Burm. f.) Steenis,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Lamiales,Mazaceae,Mazus,Mazus pumilus,EXACT
+1434594,Melampodium leucanthum Torr. & A. Gray,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Asterales,Asteraceae,Melampodium,Melampodium leucanthum,EXACT
+1434712,Metasequoia glyptostroboides Hu & W.C. Cheng,Eukaryota,Plantae,Tracheophyta,Pinopsida,Pinales,Cupressaceae,Metasequoia,Metasequoia glyptostroboides,EXACT
+1435225,Aralia californica S. Watson,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Apiales,Araliaceae,Aralia,Aralia californica,EXACT
+1435228,Nyctaginia capitata Choisy,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Caryophyllales,Nyctaginaceae,Nyctaginia,Nyctaginia capitata,EXACT
+1435260,Aralia spinosa L.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Apiales,Araliaceae,Aralia,Aralia spinosa,EXACT
+1435709,Pelargonium panduriforme Eckl. & Zeyh.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Geraniales,Geraniaceae,Pelargonium,Pelargonium panduriforme,EXACT
+1435714,Pelargonium zonale (L.) L'Hér. ex Aiton,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Geraniales,Geraniaceae,Pelargonium,Pelargonium zonale,EXACT
+1436922,Prosopis glandulosa Torr.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fabales,Fabaceae,Prosopis,Prosopis glandulosa,EXACT
+1436923,Prosopis pubescens Benth.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fabales,Fabaceae,Prosopis,Prosopis pubescens,EXACT
+1437724,Sagittaria montevidensis Cham. & Schltdl.,Eukaryota,Plantae,Tracheophyta,Liliopsida,Alismatales,Alismataceae,Sagittaria,Sagittaria montevidensis,EXACT
+1438033,Sedum albomarginatum R.T. Clausen,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Saxifragales,Crassulaceae,Sedum,Sedum albomarginatum,EXACT
+1438041,Sedum glaucophyllum R.T. Clausen,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Saxifragales,Crassulaceae,Sedum,Sedum glaucophyllum,EXACT
+1438043,Sedum laxum (Britton) A. Berger,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Saxifragales,Crassulaceae,Sedum,Sedum laxum,EXACT
+1438045,Sedum moranense Kunth,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Saxifragales,Crassulaceae,Sedum,Sedum moranense,EXACT
+1438049,Sedum niveum Davidson,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Saxifragales,Crassulaceae,Sedum,Sedum niveum,EXACT
+1438052,Sedum obtusatum A. Gray,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Saxifragales,Crassulaceae,Sedum,Sedum obtusatum,EXACT
+1438056,Sedum pulchellum Michx.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Saxifragales,Crassulaceae,Sedum,Sedum pulchellum,EXACT
+1438352,Smilax bona-nox L.,Eukaryota,Plantae,Tracheophyta,Liliopsida,Liliales,Smilacaceae,Smilax,Smilax bona-nox,EXACT
+1438354,Smilax glauca Walter,Eukaryota,Plantae,Tracheophyta,Liliopsida,Liliales,Smilacaceae,Smilax,Smilax glauca,EXACT
+1438358,Smilax laurifolia L.,Eukaryota,Plantae,Tracheophyta,Liliopsida,Liliales,Smilacaceae,Smilax,Smilax laurifolia,EXACT
+1438616,Stanleya pinnata (Pursh) Britton,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Brassicales,Brassicaceae,Stanleya,Stanleya pinnata,EXACT
+1438868,Tagetes lemmonii A. Gray,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Asterales,Asteraceae,Tagetes,Tagetes lemmonii,EXACT
+1439145,Tradescantia crassifolia Cav.,Eukaryota,Plantae,Tracheophyta,Liliopsida,Commelinales,Commelinaceae,Tradescantia,Tradescantia crassifolia,EXACT
+1439703,Xylococcus bicolor Nutt.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Ericales,Ericaceae,Arctostaphylos,Arctostaphylos bicolor,EXACT
+1440273,Brodiaea elegans Hoover,Eukaryota,Plantae,Tracheophyta,Liliopsida,Asparagales,Asparagaceae,Brodiaea,Brodiaea elegans,EXACT
+1440412,Calochortus eurycarpus S. Watson,Eukaryota,Plantae,Tracheophyta,Liliopsida,Liliales,Liliaceae,Calochortus,Calochortus eurycarpus,EXACT
+1440416,Calochortus gunnisonii S. Watson,Eukaryota,Plantae,Tracheophyta,Liliopsida,Liliales,Liliaceae,Calochortus,Calochortus gunnisonii,EXACT
+1440423,Calochortus leichtlinii Hook. f.,Eukaryota,Plantae,Tracheophyta,Liliopsida,Liliales,Liliaceae,Calochortus,Calochortus leichtlinii,EXACT
+1440425,Calochortus luteus Douglas ex Lindl.,Eukaryota,Plantae,Tracheophyta,Liliopsida,Liliales,Liliaceae,Calochortus,Calochortus luteus,EXACT
+1440440,Calochortus splendens Douglas ex Benth.,Eukaryota,Plantae,Tracheophyta,Liliopsida,Liliales,Liliaceae,Calochortus,Calochortus splendens,EXACT
+1440446,Calochortus tolmiei Hook. & Arn.,Eukaryota,Plantae,Tracheophyta,Liliopsida,Liliales,Liliaceae,Calochortus,Calochortus tolmiei,EXACT
+1440476,Calylophus hartwegii (Benth.) P.H. Raven,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Myrtales,Onagraceae,Oenothera,Oenothera hartwegii,EXACT
+1441099,Chaerophyllum tainturieri Hook.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Apiales,Apiaceae,Chaerophyllum,Chaerophyllum tainturieri,EXACT
+1441349,Cirsium altissimum (L.) Hill,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Asterales,Asteraceae,Cirsium,Cirsium altissimum,EXACT
+1441375,Cirsium horridulum Michx.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Asterales,Asteraceae,Cirsium,Cirsium horridulum,EXACT
+1441410,Cirsium texanum Buckley,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Asterales,Asteraceae,Cirsium,Cirsium texanum,EXACT
+1442541,Diervilla sessilifolia Buckley,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Dipsacales,Caprifoliaceae,Diervilla,Diervilla sessilifolia,EXACT
+1442833,Acacia berlandieri Benth.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fabales,Fabaceae,Senegalia,Senegalia berlandieri,EXACT
+1442865,Elephantopus elatus Bertol.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Asterales,Asteraceae,Elephantopus,Elephantopus elatus,EXACT
+1442930,Alocasia cucullata (Lour.) G. Don,Eukaryota,Plantae,Tracheophyta,Liliopsida,Alismatales,Araceae,Alocasia,Alocasia cucullata,EXACT
+1444049,Acacia redolens Maslin,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fabales,Fabaceae,Acacia,Acacia redolens,EXACT
+1444156,Acacia rigidula Benth.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fabales,Fabaceae,Vachellia,Vachellia rigidula,EXACT
+1444195,Hackelia velutina (Piper) I.M. Johnst.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Boraginales,Boraginaceae,Hackelia,Hackelia velutina,EXACT
+1444216,Haplophyton crooksii (L.D. Benson) L.D. Benson,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Gentianales,Apocynaceae,Haplophyton,Haplophyton crooksii,EXACT
+1447962,Aextoxicon punctatum Ruiz & Pav.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Berberidopsidales,Aextoxicaceae,Aextoxicon,Aextoxicon punctatum,EXACT
+1449139,Lithops aucampiae L. Bolus,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Caryophyllales,Aizoaceae,Lithops,Lithops aucampiae,EXACT
+1449149,Lithops olivacea L. Bolus,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Caryophyllales,Aizoaceae,Lithops,Lithops olivacea,EXACT
+1453004,Cyrtanthus elatus (Jacq.) Traub,Eukaryota,Plantae,Tracheophyta,Liliopsida,Asparagales,Amaryllidaceae,Cyrtanthus,Cyrtanthus elatus,EXACT
+1455408,Guatteria aeruginosa Standl.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Magnoliales,Annonaceae,Guatteria,Guatteria aeruginosa,EXACT
+1460343,Dischidia ovata Benth.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Gentianales,Apocynaceae,Dischidia,Dischidia ovata,EXACT
+1463177,Trachelospermum asiaticum (Siebold & Zucc.) Nakai,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Gentianales,Apocynaceae,Trachelospermum,Trachelospermum asiaticum,EXACT
+1464023,Alocasia baginda Kurniawan & P.C.Boyce,Eukaryota,Plantae,Tracheophyta,Liliopsida,Alismatales,Araceae,Alocasia,Alocasia baginda,EXACT
+1464054,Alocasia lauterbachiana (Engl.) A.Hay,Eukaryota,Plantae,Tracheophyta,Liliopsida,Alismatales,Araceae,Alocasia,Alocasia lauterbachiana,EXACT
+1464075,Alocasia reginula A.Hay,Eukaryota,Plantae,Tracheophyta,Liliopsida,Alismatales,Araceae,Alocasia,Alocasia reginula,EXACT
+1464086,Alocasia wentii Engl. & K.Krause,Eukaryota,Plantae,Tracheophyta,Liliopsida,Alismatales,Araceae,Alocasia,Alocasia wentii,EXACT
+1464088,Alocasia zebrina Schott ex Van Houtte,Eukaryota,Plantae,Tracheophyta,Liliopsida,Alismatales,Araceae,Alocasia,Alocasia zebrina,EXACT
+1464459,Anthurium clarinervium Matuda,Eukaryota,Plantae,Tracheophyta,Liliopsida,Alismatales,Araceae,Anthurium,Anthurium clarinervium,EXACT
+1464567,Anthurium faustomirandae Pérez-Farr. & Croat,Eukaryota,Plantae,Tracheophyta,Liliopsida,Alismatales,Araceae,Anthurium,Anthurium faustomirandae,EXACT
+1465016,Anthurium salvinii Hemsl.,Eukaryota,Plantae,Tracheophyta,Liliopsida,Alismatales,Araceae,Anthurium,Anthurium salvinii,EXACT
+1465026,Anthurium schlechtendalii Kunth,Eukaryota,Plantae,Tracheophyta,Liliopsida,Alismatales,Araceae,Anthurium,Anthurium schlechtendalii,EXACT
+1465149,Anthurium veitchii Mast.,Eukaryota,Plantae,Tracheophyta,Liliopsida,Alismatales,Araceae,Anthurium,Anthurium veitchii,EXACT
+1465170,Anthurium warocqueanum T.Moore,Eukaryota,Plantae,Tracheophyta,Liliopsida,Alismatales,Araceae,Anthurium,Anthurium warocqueanum,EXACT
+1470435,Wodyetia bifurcata A.K.Irvine,Eukaryota,Plantae,Tracheophyta,Liliopsida,Arecales,Arecaceae,Wodyetia,Wodyetia bifurcata,EXACT
+1486475,Cereus forbesii C.F.Först.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Caryophyllales,Cactaceae,Cereus,Cereus forbesii,EXACT
+1486501,Cereus uruguayanus R. Kiesling,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Caryophyllales,Cactaceae,Cereus,Cereus hildmannianus,EXACT
+1486655,Coryphantha elephantidens (Lem.) Lem.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Caryophyllales,Cactaceae,Coryphantha,Coryphantha elephantidens,EXACT
+1488001,Pilosocereus chrysostele (Vaupel) Byles & G.D.Rowley,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Caryophyllales,Cactaceae,Pilosocereus,Pilosocereus chrysostele,EXACT
+1488026,Pilosocereus pachycladus F. Ritter,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Caryophyllales,Cactaceae,Pilosocereus,Pilosocereus pachycladus,EXACT
+1488171,Selenicereus anthonyanus (Alexander) D.R. Hunt,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Caryophyllales,Cactaceae,Selenicereus,Selenicereus anthonyanus,EXACT
+1488206,Stenocactus multicostatus (Hildm.) A. Berger ex A.W. Hill,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Caryophyllales,Cactaceae,Stenocactus,Stenocactus multicostatus,EXACT
+1488285,Tephrocactus geometricus (A. Cast.) Backeb.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Caryophyllales,Cactaceae,Tephrocactus,Tephrocactus alexanderi,EXACT
+1491513,Pterocephalus perennis Coult.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Dipsacales,Caprifoliaceae,Pterocephalus,Pterocephalus perennis,EXACT
+1494482,Maytenus ilicifolia Mart. ex Reissek,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Celastrales,Celastraceae,Monteverdia,Monteverdia ilicifolia,EXACT
+1497434,Cyanotis somaliensis C.B.Clarke,Eukaryota,Plantae,Tracheophyta,Liliopsida,Commelinales,Commelinaceae,Cyanotis,Cyanotis somaliensis,EXACT
+1497630,Tradescantia × andersoniana W.Ludw. & Rohweder,Eukaryota,Plantae,Tracheophyta,Liliopsida,Commelinales,Commelinaceae,Tradescantia,Tradescantia andersoniana,EXACT
+1497667,Tradescantia sillamontana Matuda,Eukaryota,Plantae,Tracheophyta,Liliopsida,Commelinales,Commelinaceae,Tradescantia,Tradescantia sillamontana,EXACT
+1503981,Cirsium palustre (L.) Coss. ex Scop.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Asterales,Asteraceae,Cirsium,Cirsium palustre,EXACT
+1506976,Erechtites minima (Poir.) DC.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Asterales,Asteraceae,Senecio,Senecio minimus,FUZZY
+1513142,Lactuca alpina (L.) A.Gray,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Asterales,Asteraceae,Cicerbita,Cicerbita alpina,EXACT
+1513780,Leptinella potentillina F.Muell.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Asterales,Asteraceae,Leptinella,Leptinella potentillina,EXACT
+1514035,Leucophyta brownii Cass.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Asterales,Asteraceae,Calocephalus,Calocephalus brownii,EXACT
+1514627,Melampodium divaricatum (Rich. ex Rich.) DC.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Asterales,Asteraceae,Melampodium,Melampodium divaricatum,EXACT
+1516297,Othonna capensis L.H.Bailey,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Asterales,Asteraceae,Crassothonna,Crassothonna capensis,EXACT
+1518683,Rhodanthe chlorocephala (Turcz.) Paul G.Wilson,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Asterales,Asteraceae,Rhodanthe,Rhodanthe chlorocephala,EXACT
+1522375,Tagetes lemmonii A.Gray,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Asterales,Asteraceae,Tagetes,Tagetes lemmonii,EXACT
+1522377,Tagetes lunulata Ortega,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Asterales,Asteraceae,Tagetes,Tagetes lunulata,EXACT
+1529081,Sedum adolphii Raym.-Hamet,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Saxifragales,Crassulaceae,Sedum,Sedum adolphi,FUZZY
+1529084,Sedum allantoides Rose,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Saxifragales,Crassulaceae,Sedum,Sedum allantoides,EXACT
+1529107,Sedum burrito Moran,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Saxifragales,Crassulaceae,Sedum,Sedum burrito,EXACT
+1529124,Sedum clavatum R.T. Clausen,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Saxifragales,Crassulaceae,Sedum,Sedum clavatum,EXACT
+1529128,Sedum compressum Rose,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Saxifragales,Crassulaceae,Sedum,Sedum palmeri,EXACT
+1529144,Sedum cyaneum J. Rudolph,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Saxifragales,Crassulaceae,Hylotelephium,Hylotelephium cyaneum,EXACT
+1529148,Sedum decumbens R.T. Clausen,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Saxifragales,Crassulaceae,Sedum,Sedum kimnachii,EXACT
+1529179,Sedum furfuraceum Moran,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Saxifragales,Crassulaceae,Sedum,Sedum furfuraceum,EXACT
+1529205,Sedum hernandezii J. Meyrán,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Saxifragales,Crassulaceae,Sedum,Sedum hernandezii,EXACT
+1529212,Sedum japonicum Siebold ex Miq.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Saxifragales,Crassulaceae,Sedum,Sedum japonicum,EXACT
+1529242,Sedum makinoi Maxim.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Saxifragales,Crassulaceae,Sedum,Sedum makinoi,EXACT
+1529265,Sedum nussbaumerianum Bitter,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Saxifragales,Crassulaceae,Sedum,Sedum adolphi,EXACT
+1529305,Sedum praealtum A.DC.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Saxifragales,Crassulaceae,Sedum,Sedum praealtum,EXACT
+1529328,Sedum rubrotinctum R.T. Clausen,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Saxifragales,Crassulaceae,Sedum,Sedum rubrotinctum,EXACT
+1535203,Uncinia rubra Colenso ex Boott,Eukaryota,Plantae,Tracheophyta,Liliopsida,Poales,Cyperaceae,Carex,Carex punicea,EXACT
+1538569,Empetrum rubrum Vahl ex Willd.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Ericales,Ericaceae,Empetrum,Empetrum rubrum,EXACT
+1542499,Acalypha macrostachya Jacq.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Malpighiales,Euphorbiaceae,Acalypha,Acalypha macrostachya,EXACT
+1550658,Pelargonium echinatum Curtis,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Geraniales,Geraniaceae,Pelargonium,Pelargonium echinatum,EXACT
+1550692,Pelargonium × hortorum L.H. Bailey,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Geraniales,Geraniaceae,Pelargonium,Pelargonium hortorum,EXACT
+1550785,Pelargonium sidoides DC.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Geraniales,Geraniaceae,Pelargonium,Pelargonium sidoides,EXACT
+1550799,Pelargonium tomentosum Jacq.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Geraniales,Geraniaceae,Pelargonium,Pelargonium tomentosum,EXACT
+1560405,Lavandula canariensis (L.) Mill.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Lamiales,Lamiaceae,Lavandula,Lavandula canariensis,EXACT
+1567995,Acacia auriculiformis Benth.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fabales,Fabaceae,Acacia,Acacia auriculiformis,EXACT
+1568056,Acacia brevispica Harms,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fabales,Fabaceae,Senegalia,Senegalia brevispica,EXACT
+1568102,Acacia caven (Molina) Molina,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fabales,Fabaceae,Vachellia,Vachellia caven,EXACT
+1568134,Acacia cognata Domin,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fabales,Fabaceae,Acacia,Acacia cognata,EXACT
+1568144,Acacia confluens Maiden & Blakeley,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fabales,Fabaceae,Acacia,Acacia confluens,EXACT
+1568799,Acacia podalyriifolia G.Don,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fabales,Fabaceae,Acacia,Acacia podalyriifolia,EXACT
+1568914,Acacia saligna (Labill.) Wendl.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fabales,Fabaceae,Acacia,Acacia saligna,EXACT
+1576296,Dalbergia retusa Hemsl.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fabales,Fabaceae,Dalbergia,Dalbergia retusa,EXACT
+1580985,Lupinus nootkatensis Sims,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fabales,Fabaceae,Lupinus,Lupinus nootkatensis,EXACT
+1584568,Prosopis pallida (Willd.) Kunth,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fabales,Fabaceae,Prosopis,Prosopis pallida,EXACT
+1600531,Cedrela fissilis Vell.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Sapindales,Meliaceae,Cedrela,Cedrela fissilis,EXACT
+1608001,Nepenthes mirabilis (Lour.) Druce,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Caryophyllales,Nepenthaceae,Nepenthes,Nepenthes mirabilis,EXACT
+1608003,Nepenthes × neglecta Macfarl.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Caryophyllales,Nepenthaceae,Nepenthes,Nepenthes neglecta,EXACT
+1608023,Nothofagus betuloides (Mirb.) Oerst.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fagales,Nothofagaceae,Nothofagus,Nothofagus betuloides,EXACT
+1608027,Nothofagus dombeyi (Mirb.) Oerst.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fagales,Nothofagaceae,Nothofagus,Nothofagus dombeyi,EXACT
+1608034,Nothofagus nitida (Phil.) Krasser,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fagales,Nothofagaceae,Nothofagus,Nothofagus nitida,EXACT
+1608440,Nymphaea rubra Roxb. ex Andrews,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Nymphaeales,Nymphaeaceae,Nymphaea,Nymphaea rubra,EXACT
+1617292,Dendrobium anosmum Lindl.,Eukaryota,Plantae,Tracheophyta,Liliopsida,Asparagales,Orchidaceae,Dendrobium,Dendrobium anosmum,EXACT
+1617904,Dendrobium kingianum Bidwill ex Lindl.,Eukaryota,Plantae,Tracheophyta,Liliopsida,Asparagales,Orchidaceae,Dendrobium,Dendrobium kingianum,EXACT
+1618100,Dendrobium munificum (Finet) Schltr.,Eukaryota,Plantae,Tracheophyta,Liliopsida,Asparagales,Orchidaceae,Dendrobium,Dendrobium munificum,EXACT
+1618570,Dendrobium thyrsiflorum B.S.Williams,Eukaryota,Plantae,Tracheophyta,Liliopsida,Asparagales,Orchidaceae,Dendrobium,Dendrobium thyrsiflorum,EXACT
+1618661,Dendrobium victoriae-reginae Loher,Eukaryota,Plantae,Tracheophyta,Liliopsida,Asparagales,Orchidaceae,Dendrobium,Dendrobium victoriae-reginae,EXACT
+1621823,Erycina pusilla (L.) N.H.Williams & M.W.Chase,Eukaryota,Plantae,Tracheophyta,Liliopsida,Asparagales,Orchidaceae,Erycina,Erycina pusilla,EXACT
+1638998,"Adlumia fungosa (Aiton) Britton, Sterns & Poggenb.",Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Ranunculales,Papaveraceae,Adlumia,Adlumia fungosa,EXACT
+1643184,Peperomia albovittata C. DC.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Piperales,Piperaceae,Peperomia,Peperomia albovittata,EXACT
+1643341,Peperomia clusiifolia (Jacq.) Hook.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Piperales,Piperaceae,Peperomia,Peperomia clusiifolia,EXACT
+1643349,Peperomia columella Rauh & Hutchison,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Piperales,Piperaceae,Peperomia,Peperomia columella,EXACT
+1643491,Peperomia ferreyrae Yunck.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Piperales,Piperaceae,Peperomia,Peperomia ferreyrae,EXACT
+1643553,Peperomia graveolens Rauh & Barthlott,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Piperales,Piperaceae,Peperomia,Peperomia graveolens,EXACT
+1643690,Peperomia maculosa (L.) Hook.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Piperales,Piperaceae,Peperomia,Peperomia maculosa,EXACT
+1643819,Peperomia pecuniifolia Trel. & Standl.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Piperales,Piperaceae,Peperomia,Peperomia pecuniifolia,EXACT
+1643866,Peperomia polybotrya Kunth,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Piperales,Piperaceae,Peperomia,Peperomia polybotrya,EXACT
+1643887,Peperomia prostrata B.S. Williams,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Piperales,Piperaceae,Peperomia,Peperomia prostrata,EXACT
+1644145,Peperomia tetragona Ruiz & Pav.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Piperales,Piperaceae,Peperomia,Peperomia tetragona,EXACT
+1644223,Peperomia verticillata (L.) A.Dietr.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Piperales,Piperaceae,Peperomia,Peperomia verticillata,EXACT
+1646149,Hebe andersonii (Lindl. & J. Paxton) Cockayne,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Lamiales,Plantaginaceae,Veronica,Veronica andersonii,EXACT
+1662426,Lomatia ferruginea R. Br.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Proteales,Proteaceae,Lomatia,Lomatia ferruginea,EXACT
+1663341,Anemone pavoniana Boiss.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Ranunculales,Ranunculaceae,Anemone,Anemone baldensis,EXACT
+1663381,Anemone tomentosa (Maxim.) C.Pei,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Ranunculales,Ranunculaceae,Eriocapitella,Eriocapitella tomentosa,EXACT
+1664348,Hepatica nobilis Mill.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Ranunculales,Ranunculaceae,Hepatica,Hepatica nobilis,EXACT
+1667445,Fragaria × ananassa (Duchesne ex Weston) Duchesne ex Rozier,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Rosales,Rosaceae,Fragaria,Fragaria ananassa,EXACT
+1675513,Margaritopsis haematocarpa (Standl.) C.M.Taylor,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Gentianales,Rubiaceae,Eumachia,Eumachia haematocarpa,EXACT
+1682159,Angostura granulosa (Kallunki) Kallunki,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Sapindales,Rutaceae,Angostura,Angostura granulosa,EXACT
+1689963,Smilax excelsa L.,Eukaryota,Plantae,Tracheophyta,Liliopsida,Liliales,Smilacaceae,Smilax,Smilax excelsa,EXACT
+1694631,Coussapoa villosa Poepp. & Endl.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Rosales,Urticaceae,Coussapoa,Coussapoa villosa,EXACT
+1697960,Cyphostemma cyphopetalum (Fresen.) Desc. ex Wild & R.B.Drumm.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Vitales,Vitaceae,Cyphostemma,Cyphostemma cyphopetalum,EXACT
+1697991,Cyphostemma juttae (Dinter & Gilg) Desc.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Vitales,Vitaceae,Cyphostemma,Cyphostemma juttae,EXACT
+1698065,Cyphostemma serpens (Hochst. ex A.Rich.) Desc.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Vitales,Vitaceae,Cyphostemma,Cyphostemma serpens,EXACT
+1711751,Nepenthes alata Blanco,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Caryophyllales,Nepenthaceae,Nepenthes,Nepenthes alata,EXACT
+1711753,Nepenthes truncata Macfarl.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Caryophyllales,Nepenthaceae,Nepenthes,Nepenthes truncata,EXACT
+1711775,Lavandula spp.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Lamiales,Lamiaceae,Lavandula,Lavandula spp.,HIGHERRANK
+1711787,Cymbalaria muralis P.Gaertn.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Lamiales,Plantaginaceae,Cymbalaria,Cymbalaria muralis,EXACT
+1711873,Aphelandra aurantiaca Lindl.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Lamiales,Acanthaceae,Aphelandra,Aphelandra aurantiaca,EXACT
+1712003,Guatteria dolichopoda Donn. Sm.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Magnoliales,Annonaceae,Guatteria,Guatteria dolichopoda,EXACT
+1712019,Stenanona costaricensis R.E. Fr.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Magnoliales,Annonaceae,Stenanona,Stenanona costaricensis,EXACT
+1712365,Schefflera morototoni (Aubl.) Maguire,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Apiales,Araliaceae,Didymopanax,Didymopanax morototoni,EXACT
+1713198,Bourreria andrieuxii (DC.) Hemsl.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Boraginales,Ehretiaceae,Bourreria,Bourreria andrieuxii,EXACT
+1713199,Bourreria costaricensis (Standl.) A.H. Gentry,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Boraginales,Ehretiaceae,Bourreria,Bourreria costaricensis,EXACT
+1717570,Alibertia edulis (Rich.) A. Rich.,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Gentianales,Rubiaceae,Alibertia,Alibertia edulis,EXACT
+1718287,Acacia senegalensis (Houtt.) Roberty,Eukaryota,Plantae,Tracheophyta,Magnoliopsida,Fabales,Fabaceae,Senegalia,Senegalia senegal,EXACT
