@@ -1,0 +1,3 @@
+| run               | goal    |   eps_255 |   n |   success_rate |   not_applicable |   wrong_kingdom |   wrong_phylum |   wrong_class |   wrong_order |   wrong_family |   wrong_genus |
+|:------------------|:--------|----------:|----:|---------------:|-----------------:|----------------:|---------------:|--------------:|--------------:|---------------:|--------------:|
+| clover_cw_species | species |       nan |  40 |            0.1 |                0 |               0 |              0 |             0 |             0 |              0 |             0 |
