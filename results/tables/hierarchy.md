@@ -14,3 +14,8 @@
 | full_cw_species          | species       |     nan   | 200 |          0.075 |                0 |               0 |              0 |         0     |         0.6   |          0.6   |         0.733 |
 | full_cw_species_k5       | species       |     nan   | 379 |          0.855 |                0 |               0 |              0 |         0.086 |         0.33  |          0.33  |         0.472 |
 | full_cw_within-genus_k5  | within:genus  |     nan   | 173 |          0.769 |               27 |               0 |              0 |         0     |         0     |          0     |         0     |
+| full_pgd_species         | species       |       0.5 | 200 |          0.415 |                0 |               0 |              0 |         0.048 |         0.301 |          0.313 |         0.41  |
+| full_pgd_species         | species       |       1   | 200 |          1     |                0 |               0 |              0 |         0.055 |         0.265 |          0.28  |         0.415 |
+| full_pgd_species         | species       |       2   | 200 |          1     |                0 |               0 |              0 |         0.05  |         0.255 |          0.265 |         0.405 |
+| full_pgd_species         | species       |       4   | 200 |          1     |                0 |               0 |              0 |         0.05  |         0.25  |          0.26  |         0.395 |
+| full_pgd_species         | species       |       8   | 200 |          1     |                0 |               0 |              0 |         0.07  |         0.265 |          0.28  |         0.415 |
