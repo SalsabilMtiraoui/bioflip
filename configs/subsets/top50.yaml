@@ -1,4 +1,0 @@
-# The 50 species with the most training images: many genera and families, fast (good for step 5 experiments)
-name: top50
-mode: top_k
-top_k: 50

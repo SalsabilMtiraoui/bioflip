@@ -1,5 +1,0 @@
-# Clovers only (genus Trifolium, 39 species): the small subset to get the pipeline working end to end.
-# (Pl@ntNet-300K has no oaks.)
-name: clover
-mode: genus
-genera: [Trifolium]
