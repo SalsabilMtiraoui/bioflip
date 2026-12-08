@@ -3,12 +3,18 @@
 run & method & goal & eps_255 & n & success_rate & success_before_png & l2 & linf_255 & psnr & ssim & lpips \\
 \midrule
 clover_cw_species & cw & species & -- & 40 & 0.100 & 1.000 & 0.167 & 4.000 & 69.277 & 1.000 & 0.000 \\
+clover_pgd_species & pgd & species & 0.500 & 40 & 0.300 & 1.000 & 0.601 & 1.000 & 57.366 & 1.000 & 0.000 \\
+clover_pgd_species & pgd & species & 1.000 & 40 & 1.000 & 1.000 & 1.229 & 1.000 & 51.147 & 0.998 & 0.000 \\
+clover_pgd_species & pgd & species & 2.000 & 40 & 1.000 & 1.000 & 2.129 & 2.000 & 46.374 & 0.995 & 0.001 \\
+clover_pgd_species & pgd & species & 4.000 & 40 & 1.000 & 1.000 & 4.233 & 4.000 & 40.403 & 0.982 & 0.003 \\
+clover_pgd_species & pgd & species & 8.000 & 40 & 1.000 & 1.000 & 8.385 & 8.000 & 34.466 & 0.935 & 0.019 \\
 full_cw_escape-class_k5 & cw & escape:class & -- & 200 & 0.665 & 1.000 & 0.463 & 6.000 & 59.622 & 1.000 & 0.000 \\
 full_cw_escape-family & cw & escape:family & -- & 200 & 0.110 & 1.000 & 0.267 & 4.000 & 64.417 & 1.000 & 0.000 \\
 full_cw_escape-family_k5 & cw & escape:family & -- & 200 & 0.790 & 1.000 & 0.367 & 5.500 & 61.635 & 1.000 & 0.000 \\
 full_cw_escape-genus_k5 & cw & escape:genus & -- & 200 & 0.840 & 1.000 & 0.351 & 5.000 & 62.020 & 1.000 & 0.000 \\
 full_cw_escape-order_k5 & cw & escape:order & -- & 200 & 0.795 & 1.000 & 0.376 & 6.000 & 61.434 & 1.000 & 0.000 \\
 full_cw_species & cw & species & -- & 200 & 0.075 & 1.000 & 0.206 & 4.000 & 66.658 & 1.000 & 0.000 \\
+full_cw_species_k5 & cw & species & -- & 379 & 0.855 & 1.000 & 0.340 & 5.000 & 62.306 & 1.000 & 0.000 \\
 full_cw_within-genus_k5 & cw & within:genus & -- & 173 & 0.769 & 1.000 & 0.397 & 6.000 & 60.963 & 1.000 & 0.000 \\
 \bottomrule
 \end{tabular}

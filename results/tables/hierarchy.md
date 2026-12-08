@@ -1,10 +1,16 @@
 | run                      | goal          |   eps_255 |   n |   success_rate |   not_applicable |   wrong_kingdom |   wrong_phylum |   wrong_class |   wrong_order |   wrong_family |   wrong_genus |
 |:-------------------------|:--------------|----------:|----:|---------------:|-----------------:|----------------:|---------------:|--------------:|--------------:|---------------:|--------------:|
-| clover_cw_species        | species       |       nan |  40 |          0.1   |                0 |               0 |              0 |         0     |         0     |          0     |         0     |
-| full_cw_escape-class_k5  | escape:class  |       nan | 200 |          0.665 |                0 |               0 |              0 |         1     |         1     |          1     |         1     |
-| full_cw_escape-family    | escape:family |       nan | 200 |          0.11  |                0 |               0 |              0 |         0.091 |         0.955 |          1     |         1     |
-| full_cw_escape-family_k5 | escape:family |       nan | 200 |          0.79  |                0 |               0 |              0 |         0.203 |         0.943 |          1     |         1     |
-| full_cw_escape-genus_k5  | escape:genus  |       nan | 200 |          0.84  |                0 |               0 |              0 |         0.173 |         0.685 |          0.732 |         1     |
-| full_cw_escape-order_k5  | escape:order  |       nan | 200 |          0.795 |                0 |               0 |              0 |         0.226 |         1     |          1     |         1     |
-| full_cw_species          | species       |       nan | 200 |          0.075 |                0 |               0 |              0 |         0     |         0.6   |          0.6   |         0.733 |
-| full_cw_within-genus_k5  | within:genus  |       nan | 173 |          0.769 |               27 |               0 |              0 |         0     |         0     |          0     |         0     |
+| clover_cw_species        | species       |     nan   |  40 |          0.1   |                0 |               0 |              0 |         0     |         0     |          0     |         0     |
+| clover_pgd_species       | species       |       0.5 |  40 |          0.3   |                0 |               0 |              0 |         0     |         0     |          0     |         0     |
+| clover_pgd_species       | species       |       1   |  40 |          1     |                0 |               0 |              0 |         0     |         0     |          0     |         0     |
+| clover_pgd_species       | species       |       2   |  40 |          1     |                0 |               0 |              0 |         0     |         0     |          0     |         0     |
+| clover_pgd_species       | species       |       4   |  40 |          1     |                0 |               0 |              0 |         0     |         0     |          0     |         0     |
+| clover_pgd_species       | species       |       8   |  40 |          1     |                0 |               0 |              0 |         0     |         0     |          0     |         0     |
+| full_cw_escape-class_k5  | escape:class  |     nan   | 200 |          0.665 |                0 |               0 |              0 |         1     |         1     |          1     |         1     |
+| full_cw_escape-family    | escape:family |     nan   | 200 |          0.11  |                0 |               0 |              0 |         0.091 |         0.955 |          1     |         1     |
+| full_cw_escape-family_k5 | escape:family |     nan   | 200 |          0.79  |                0 |               0 |              0 |         0.203 |         0.943 |          1     |         1     |
+| full_cw_escape-genus_k5  | escape:genus  |     nan   | 200 |          0.84  |                0 |               0 |              0 |         0.173 |         0.685 |          0.732 |         1     |
+| full_cw_escape-order_k5  | escape:order  |     nan   | 200 |          0.795 |                0 |               0 |              0 |         0.226 |         1     |          1     |         1     |
+| full_cw_species          | species       |     nan   | 200 |          0.075 |                0 |               0 |              0 |         0     |         0.6   |          0.6   |         0.733 |
+| full_cw_species_k5       | species       |     nan   | 379 |          0.855 |                0 |               0 |              0 |         0.086 |         0.33  |          0.33  |         0.472 |
+| full_cw_within-genus_k5  | within:genus  |     nan   | 173 |          0.769 |               27 |               0 |              0 |         0     |         0     |          0     |         0     |
