@@ -16,4 +16,5 @@ open_clip_torch           # optional: transfer to BioCLIP (scripts/07)
 gradio                    # human perceptibility study (scripts/08)
 ipykernel                 # run notebooks/project.ipynb in VS Code
 pytest
+open_clip_torch           #Black-Box part
 # optional, for FID (scripts/06_report.py --fid):  pip install torch-fidelity
