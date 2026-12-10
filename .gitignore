@@ -7,5 +7,8 @@ __pycache__/
 # large files: the dataset, the embeddings, the attacked images
 data/*.zip
 data/plantnet_300K/
-outputs/
+# only the embeddings, not the plots and CSVs
+outputs/*/*embeddings*
+outputs/*embeddings*
+*.pt
 logs/
