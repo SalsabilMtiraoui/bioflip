@@ -1,8 +1,0 @@
-{
-  "gpu": "NVIDIA GeForce RTX 2060",
-  "embedding (images/s)": 40.2,
-  "full Pl@ntNet embedding, 275k images (min)": 114.1,
-  "attack: ms per Adam step per image": 74.89,
-  "steps experiment, 389 images x 750 steps (min)": 364.2,
-  "peak GPU memory (GB)": 0.99
-}

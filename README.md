@@ -1,59 +1,66 @@
-# Fooling a plant classifier with adversarial noise
+# BioFlip: fooling species classifiers with invisible noise
 
-We build a plant classifier as in [BioBench](https://imageomics.github.io/biobench/) (**DINOv3 ViT-S/16 embeddings +
-logistic regression on Pl@ntNet-300K**), then learn small perturbations E so that `classifier(Image + E)` is wrong
-while E stays (nearly) invisible. We then steer the error through the taxonomy: wrong species but right genus,
-wrong family, wrong order...
+MSGAI26 course project. We build a plant classifier exactly as in [BioBench](https://imageomics.github.io/biobench/)
+(frozen **DINOv3 ViT-S/16** + logistic regression on **Pl@ntNet-300K**), then optimise a small noise `E` so that
+`classifier(image + E)` is wrong while `E` stays invisible.
 
-| Step | What | Code |
-|---|---|---|
-| 1 | Image → DINOv3 ViT-S/16 → embedding (BioBench preprocessing: resize 256, crop 256, CLIP mean/std, CLS token) | `src/biofool/encoder.py`, `scripts/00_check.py` |
-| 2 | Pl@ntNet-300K v1 (306k images, 1081 species), read directly from the zip; subsets (oaks, top-50, full); taxonomy from GBIF | `src/biofool/data.py`, `scripts/01_download.py`, `scripts/02_taxonomy.py` |
-| 3 | Logistic regression on the embeddings, macro F1 on val. **Target: 43.0** (BioBench, DINOv3 ViT-S/16) | `src/biofool/probe.py`, `scripts/03_features.py`, `scripts/04_probe.py` |
-| 4 | Attack: `LR(Image + E) ≠ class`, minimise ‖E‖ with Adam (Carlini-Wagner L2, as recommended by Tramèr et al. 2020); PGD with an L∞ budget; visibility: L2, L∞, PSNR, SSIM, LPIPS, FID, human test | `src/biofool/attacks.py`, `src/biofool/metrics.py`, `scripts/05_attack.py`, `scripts/08_perceptibility.py` |
-| 5 | Hierarchical goals: `within:genus` (wrong species, right genus), `escape:family`, `escape:order`, ... | `goal_mask` in `src/biofool/attacks.py` |
-| — | Tables and figures; optional transfer to BioCLIP | `scripts/06_report.py`, `scripts/07_transfer_bioclip.py` |
+1. **White-box attacks** on DINOv3 + LR (upper bound): minimal-norm attack (Carlini–Wagner style, Adam) and PGD,
+   at the species level and at higher taxonomic levels (genus, family, order, class).
+2. **Black-box 1**: do the attacked images also fool **BioCLIP** + the same classifier?
+3. **Black-box 2**: do they fool the public **Pl@ntNet API**?
+4. **Extension**: the same experiments on **iNat21** images from all kingdoms (up to phylum and kingdom).
 
-The notebook `notebooks/project.ipynb` follows the same steps and shows the results.
+## Repository
 
-## Quick start
+| Path | Content |
+|---|---|
+| `notebooks/project.ipynb` | the whole project, step by step, with results |
+| `src/embeddings.py` | embedding extraction, saved in resumable shards |
+| `src/taxonomy.py` | GBIF taxonomy lookup and rank ids |
+| `src/attacks.py` | minimal-norm attack, PGD, transfer evaluation, SSIM |
+| `data/plantnet_taxonomy.csv` | GBIF hierarchy of the 1,081 Pl@ntNet species |
+| `outputs/dinov3/` | white-box results (CSV + figures) |
+| `outputs/bioclip/` | transfer to BioCLIP + LR |
+| `outputs/plantnet_api/` | transfer to the Pl@ntNet API |
+| `outputs/inat21/results/` | iNat21 extension |
 
-Step-by-step guide (Windows, RTX 2060, in French): **[docs/GUIDE_FR.md](docs/GUIDE_FR.md)**.
+## How to run
 
 ```bash
-pip install torch torchvision --index-url https://download.pytorch.org/whl/cu128   # your CUDA build
-pip install -r requirements.txt && pip install -e .
-hf auth login                      # then accept the DINOv3 licence on its Hugging Face page
-python scripts/00_check.py         # GPU, DINOv3, gradients
-python scripts/01_download.py      # Pl@ntNet-300K, 29.5 GB, resumable
-python scripts/02_taxonomy.py      # hierarchy from GBIF -> data/plantnet_taxonomy.csv
-python scripts/03_features.py --subset full
-python scripts/04_probe.py --subset full                       # macro F1, target 43.0
-python scripts/05_attack.py --subset full --method cw --goal species
-python scripts/05_attack.py --subset full --method cw --goal escape:family
-python scripts/06_report.py                                    # results/tables, results/figures
-pytest                             # offline tests: the whole pipeline on a fake dataset and a tiny DINOv3
+pip install torch torchvision --index-url https://download.pytorch.org/whl/cu128   # PyTorch for your CUDA
+pip install -r requirements.txt
 ```
 
-All scripts accept `--subset full|oak|top50`, `--profile rtx2060|t4` and `--set key=value` (see
-`configs/default.yaml`). Long steps are resumable: feature shards and attacked images already on disk are skipped.
+1. Request access to [DINOv3 ViT-S/16](https://huggingface.co/facebook/dinov3-vits16-pretrain-lvd1689m) on
+   Hugging Face and create a token.
+2. Optional: get a [Pl@ntNet API key](https://my.plantnet.org/) (500 requests per day).
+3. Open `notebooks/project.ipynb` and run all cells. The notebook asks for the keys (never stored in the code),
+   downloads Pl@ntNet-300K (29.5 GB, Zenodo) and iNat21 val (8.4 GB), and saves everything in `data/` and
+   `outputs/`. Long steps are resumable.
 
-## Attack goals
+We ran it on an NVIDIA RTX 4090 (University of Bern cluster). The minimal-norm attack (100 Adam steps) on
+389 images takes about one minute there.
 
-For each image the goal defines a set T of "success" classes; both attacks minimise
-`max_{j∉T} z_j − max_{j∈T} z_j` (logits z):
+## Main results
 
-| `--goal` | success means |
+| | Result |
 |---|---|
-| `species` | any wrong species |
-| `within:genus` | another species of the same genus (the error stays low in the tree) |
-| `escape:genus`, `escape:family`, `escape:order`, `escape:class` | a species of another genus / family / order / class |
+| DINOv3 + LR, Pl@ntNet val macro F1 | **43.0** (BioBench: 43.0) |
+| BioCLIP + LR, Pl@ntNet val macro F1 | 43.2 |
+| White-box minimal-norm attack (species), 389 images | **97.4 %** fooled, median L2 1.61, SSIM 0.996 |
+| White-box, other ranks (genus / family / order / class) | 97.4 / 97.4 / 96.9 / 99.5 % |
+| White-box PGD, max change 1/255 per pixel | 100 % fooled |
+| Transfer to BioCLIP (conditional ASR): minimal-norm / PGD 8/255 / PGD 16/255 | 0.6 / 15.1 / 29.9 % (random noise 16/255: 17.4 %) |
+| Transfer to Pl@ntNet API (conditional ASR): minimal-norm / PGD 8/255 / PGD 16/255 | 0 / 16.1 / 29.0 % |
+| iNat21 (3,000 species, all kingdoms): white-box species → kingdom | 93.1 → 97.7 % fooled |
+| iNat21 transfer to BioCLIP: PGD 16/255 vs random noise 16/255 | 35.7 % vs 23.6 % |
 
-Success is always re-checked on the saved 8-bit PNG.
+Conditional ASR = share of images fooled among those the target model recognised before the attack.
+Success is always measured after rounding to 8-bit images.
 
 ## References
 
-Siméoni et al., *DINOv3*, 2025 · Garcin et al., *Pl@ntNet-300K*, NeurIPS Datasets & Benchmarks 2021 ·
-Stevens et al., *BioBench* · Carlini & Wagner, *Towards Evaluating the Robustness of Neural Networks*, S&P 2017 ·
-Madry et al., *Towards Deep Learning Models Resistant to Adversarial Attacks*, ICLR 2018 · Tramèr et al.,
-*On Adaptive Attacks to Adversarial Example Defenses*, NeurIPS 2020 · Zhang et al., *LPIPS*, CVPR 2018.
+Siméoni et al., *DINOv3*, 2025 · Stevens et al., *BioCLIP*, CVPR 2024 · Stevens et al., *BioBench* ·
+Garcin et al., *Pl@ntNet-300K*, NeurIPS Datasets & Benchmarks 2021 · Van Horn et al., *iNat21*, CVPR 2021 ·
+Carlini & Wagner, S&P 2017 · Madry et al., ICLR 2018 · Tramèr et al., *On Adaptive Attacks to Adversarial
+Example Defenses*, NeurIPS 2020 · Wang et al., *SSIM*, IEEE TIP 2004.

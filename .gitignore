@@ -1,14 +1,20 @@
 __pycache__/
 *.pyc
 .venv/
-*.egg-info/
 .ipynb_checkpoints/
-.pytest_cache/
-# large files: the dataset, the embeddings, the attacked images
+
+# large files: datasets, embeddings, attacked images, model weights
 data/*.zip
 data/plantnet_300K/
-# only the embeddings, not the plots and CSVs
-outputs/*/*embeddings*
+data/inat21/
+outputs/*/embeddings*/
 outputs/*embeddings*
+outputs/inat21/embeddings/
+outputs/inat21/attacks/
+outputs/images/
 *.pt
-logs/
+*.npy
+*.npz
+
+outputs/attacks/
+outputs/features/

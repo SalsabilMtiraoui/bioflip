@@ -1,20 +1,13 @@
-# Install PyTorch first with the CUDA build of your machine (see docs/GUIDE_FR.md), then: pip install -r requirements.txt
+# Install PyTorch first with the CUDA build of your machine, then: pip install -r requirements.txt
 torch>=2.3
 torchvision
 transformers>=4.56        # DINOv3 support
-huggingface_hub
+open_clip_torch           # BioCLIP
+torchmetrics              # SSIM
 numpy
 pandas
-scikit-learn
-pyyaml
+scikit-learn              # macro F1
 pillow
 matplotlib
-tabulate
-torchmetrics              # SSIM, FID
-lpips                     # perceptual distance (downloads AlexNet weights once)
-open_clip_torch           # optional: transfer to BioCLIP (scripts/07)
-gradio                    # human perceptibility study (scripts/08)
-ipykernel                 # run notebooks/project.ipynb in VS Code
-pytest
-open_clip_torch           #Black-Box part
-# optional, for FID (scripts/06_report.py --fid):  pip install torch-fidelity
+requests                  # Pl@ntNet API
+ipykernel                 # run the notebook in VS Code / Jupyter
