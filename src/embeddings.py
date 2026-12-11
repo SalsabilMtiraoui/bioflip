@@ -32,11 +32,9 @@ def extract_embeddings(files, encoder, dataset_cls, zip_path,
     return embeddings.numpy(), labels
 
 # Extract and save in batches (so it's resumable)
-def extract_and_save_batches(files, split, encoder, dataset_cls,
-                             zip_path, transform, device, output_dir,
-                             batch_size=32, shard_size=5000,
-                             normalize=False):
-
+def extract_and_save_batches(files, split, encoder, dataset_cls, zip_path, transform, device,
+                             output_dir, batch_size=32, shard_size=5000, normalize=False):
+    
     save_dir = output_dir / f"embeddings_{split}"
     save_dir.mkdir(parents=True, exist_ok=True)
 

@@ -104,27 +104,27 @@ def pgd_attack(x, y, classifier, encoder, eps, steps=50, rel_step=0.25):
     return ((x + delta).detach() * 255).round() / 255          # what a saved PNG can hold
 
 
-def evaluate_pgd(all_x, all_y, classifier, encoder, eps_values=(0.5, 1, 2, 4, 8), batch_size=32, steps=50):
+def evaluate_pgd(all_x, all_y, pgd_imgs, classifier, encoder):
     rows = []
-    for eps_255 in eps_values: # test different maximum pixel changes
-        fooled_all, l2_all, adv_all = [], [], []
+    for eps_255, adv_all in pgd_imgs.items():
+        # Move images to the same device as the original images
+        adv_all = adv_all.to(all_x.device)
+        fooled_all, l2_all = [], []
 
-        for start in range(0, len(all_x), batch_size):
-            x = all_x[start:start + batch_size]
-            y = all_y[start:start + batch_size]
-
-            adv = pgd_attack(x, y, classifier, encoder, eps_255 / 255, steps)
-
+        for start in range(0, len(all_x), 32):
+            x = all_x[start:start + 32]
+            y = all_y[start:start + 32]
+            adv = adv_all[start:start + 32]
             with torch.no_grad():
-                fooled_all.append(classifier(encoder(adv)).argmax(dim=1) != y)
+                fooled_all.append(
+                    classifier(encoder(adv)).argmax(dim=1) != y
+                )
 
             l2_all.append((adv - x).flatten(1).norm(dim=1))
-            adv_all.append(adv)
 
         fooled = torch.cat(fooled_all)
         l2 = torch.cat(l2_all)
-        median_ssim = calculate_ssim(torch.cat(adv_all), all_x, all_x.device, fooled)
-
+        median_ssim = calculate_ssim(adv_all, all_x, all_x.device, fooled)
         success = fooled.sum().item()
         total = len(all_y)
 
@@ -136,7 +136,6 @@ def evaluate_pgd(all_x, all_y, classifier, encoder, eps_values=(0.5, 1, 2, 4, 8)
         })
 
         print(rows[-1])
-
     return rows
 
 # For black-box transfer
