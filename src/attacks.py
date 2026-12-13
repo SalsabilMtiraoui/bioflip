@@ -144,7 +144,7 @@ def pgd_attack(x, y, classifier, encoder, eps, steps=50, rel_step=0.25):
     return ((x + delta).detach() * 255).round() / 255          # what a saved PNG can hold
 
 
-def evaluate_pgd(all_x, all_y, pgd_imgs, classifier, encoder):
+def evaluate_pgd(all_x, all_y, pgd_imgs, classifier, encoder, rank_ids=None):
     rows = []
     for eps_255, adv_all in pgd_imgs.items():
         # Move images to the same device as the original images
@@ -156,9 +156,13 @@ def evaluate_pgd(all_x, all_y, pgd_imgs, classifier, encoder):
             y = all_y[start:start + 32]
             adv = adv_all[start:start + 32]
             with torch.no_grad():
-                fooled_all.append(
-                    classifier(encoder(adv)).argmax(dim=1) != y
-                )
+                pred = classifier(encoder(adv)).argmax(dim=1)
+                
+                if rank_ids is None:
+                    fooled_all.append(pred != y)
+                else:
+                    ranks = rank_ids.to(y.device)
+                    fooled_all.append(ranks[pred] != ranks[y])
 
             l2_all.append((adv - x).flatten(1).norm(dim=1))
 
@@ -175,7 +179,6 @@ def evaluate_pgd(all_x, all_y, pgd_imgs, classifier, encoder):
             "median SSIM": median_ssim
         })
 
-        print(rows[-1])
     return rows
 
 # Black-box transfer
