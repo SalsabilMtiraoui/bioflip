@@ -69,6 +69,7 @@ def run_taxonomy_attack(all_x, all_y, rank_ids, rank_name, classifier, encoder, 
     }
 
 def calculate_ssim(final, original, device, fooled, batch_size=64):
+    """ Helper: compute the SSIM """
     ssim = StructuralSimilarityIndexMeasure(data_range=1.0, reduction="none").to(device)
 
     with torch.no_grad():
@@ -78,6 +79,22 @@ def calculate_ssim(final, original, device, fooled, batch_size=64):
         ])
 
     return values[fooled].median().item() if fooled.any() else float("nan")
+
+@torch.no_grad()
+def clean_correct_stats(adv, clean, mask, device):
+    """ Helper: get the L2 and SSIM for images that the classifier classified correctly while clean """
+    adv = adv.detach().to(device).float()
+    clean = clean.detach().to(device).float()
+    mask = mask.to(device)
+
+    # L2 over all images, then select the clean-correct ones
+    l2 = (adv - clean).flatten(1).norm(dim=1)
+    cc_l2 = l2[mask].median().item()
+
+    # Full tensors in; calculate_ssim applies the mask itself
+    cc_ssim = calculate_ssim(adv, clean, device, mask)
+
+    return {"cc_median_l2": cc_l2, "cc_median_ssim": cc_ssim}
 
 def run_taxonomic_pgd(x, y, rank_ids, eps_255, classifier, encoder, steps=20):
     """Rank-level PGD under an L-inf budget of eps_255/255."""
