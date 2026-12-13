@@ -47,11 +47,11 @@ We ran it on an NVIDIA RTX 4090 (University of Bern cluster). The minimal-norm a
 |---|---|
 | DINOv3 + LR, Pl@ntNet val macro F1 | **43.0** (BioBench: 43.0) |
 | BioCLIP + LR, Pl@ntNet val macro F1 | 43.2 |
-| White-box minimal-norm attack (species), 389 images | **97.9 %** fooled, median L2 1.60, SSIM 0.996 |
-| White-box, other ranks (genus / family / order / class) | 97.4 / 97.4 / 97.2 / 99.2 % |
-| White-box PGD, max change 1/255 per pixel | 100 % fooled |
-| Transfer to BioCLIP (conditional ASR): minimal-norm (all ranks) / PGD 8/255 / PGD 16/255 | ≤ 0.6 / 15.1 / 29.9 % (random noise 16/255: 16.5 %) |
-| Transfer to Pl@ntNet API, 83 images (conditional ASR): minimal-norm (all ranks) / PGD 8/255 / PGD 16/255 | ≤ 1.3 / 12.9 / 21.0 % (random noise 16/255: 8.1 %) |
+| White-box minimal-norm attack (species), 389 images | **97.4 %** fooled, median L2 1.61, SSIM 0.996 |
+| White-box, other ranks (genus / family / order / class) | 96.9 / 96.9 / 97.4 / 99.2 % |
+| White-box PGD, max change 2/255 per pixel (smallest budget tested) | 100 % fooled |
+| Transfer to BioCLIP (conditional ASR): minimal-norm (all ranks) / PGD 8/255 / PGD 16/255 | ≤ 1.1 / 15.1 / 29.9 % (random noise 16/255: 16.5 %) |
+| Transfer to Pl@ntNet API, 125 images (conditional ASR): minimal-norm (all ranks) / PGD 8/255 / PGD 16/255 | ≤ 1.8 / 12.4 / 18.6 % (random noise 16/255: 6.2 %) |
 | iNat21 (3,000 species, all kingdoms): white-box species → kingdom | 93.1 → 97.7 % fooled |
 | iNat21 transfer to BioCLIP: PGD 16/255 vs random noise 16/255 | 35.7 % vs 23.6 % |
 
